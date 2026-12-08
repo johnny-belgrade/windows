@@ -1,3 +1,7 @@
+## R055 OP05 — reference omission proof (2026-12-08)
+
+[Immutable OP05 POST](development/UUP_WORKSPACE/R055/R055_OP05_POST_20261208_ReferenceOmissionAudit.md) blob `0a651824fa40621e666dba4723916dc927352f65`; [sole live Current](BlueLite_Current_Status.md) determines NEXT. Native + independent QA PASS for all 89 provider ESD resource tables; HyperV CAB required (six exclusive index3 resources), FoDMetadata resource closure PASS but downstream download dependency HOLD. SAFE_SKIP_DOWNLOAD 0; 69/70 required staging, one HOLD. R055 OP02 remains last physical image, SIZE_HOLD +88286200 B. No source/image/VM changes.
+
 ## R055 OP04 — source closure journal router
 
 [Verified per-operation POST and 70-CAB ledger](development/UUP_WORKSPACE/R055/R055_OP04_POST_20261122_10066_FoDSourceClosure.md) (blob `565014a81ce0d58b884c9a112d78eac708073017`). Read the sole Current for the active decision. Offline source audit PASS, two acquisition dependency holds. R055 OP02 remains the last physical image.
