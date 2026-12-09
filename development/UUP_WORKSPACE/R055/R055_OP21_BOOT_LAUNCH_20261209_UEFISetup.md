@@ -1,0 +1,1 @@
+PID8548 launched on DESKTOP-NHH4PMM after BOOT_PRE readback. This is the first boot attempt, source VM GUID 5d33b7db-0c38-44d4-9a65-cc8a89f0f551. On interruption inspect local Start.json, Timeline.ndjson, Frames, live VM power state. Do not restart the VM or rebuild the ISO. Capture is still pending independent visual review.
