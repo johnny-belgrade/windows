@@ -1,0 +1,301 @@
+{
+  "Status": "PASS",
+  "PID": 1464,
+  "UTC": "2026-12-09T04:33:36.4595279Z",
+  "PlanSHA256": "4B04B8CD06BBD19C65B8015F14D6E42235CF699C781F65B9CAAF9B1E4E197346",
+  "NativeSHA256": "105CD385A5522DAEECB9864C6724DAD4ED4D3D58A3B76403231EDF843464A95D",
+  "Deleted": 178,
+  "Held": 0,
+  "HistoricalLogicalBytes": 133000864847,
+  "HistoricalFreeDelta": 132999041024,
+  "VMRemoved": 3,
+  "VMRemaining": 0,
+  "VMDisksRemoved": 4,
+  "VMLogicalBytes": 29108469760,
+  "VMFreeDelta": 29121110016,
+  "InitialFree": 95012302848,
+  "FinalFree": 257125523456,
+  "NetFreeDelta": 162113220608,
+  "LogicalDeletedTotal": 162109334607,
+  "FinalRegularFiles": 39389,
+  "FinalLogicalBytes": 24140174903,
+  "LargeCount": 24,
+  "LargeLogicalBytes": 15267982849,
+  "LargeFiles": [
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_Stage1_S30_26300.9711_CBSOwnerAudit\\SOFTWARE.audit",
+      "Bytes": 76808192,
+      "Disposition": "KEEP_REFERENCE",
+      "Reason": "Unique raw CBS ownership/OneDrive evidence for open analysis",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "C020CB4B6C043CE36AD4EABFBF97E43F009838ED61300DA8EBEAE6FFE8DAB9F4"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_Photos_20261121\\install.R055.Photos.LZX.wim",
+      "Bytes": 5588286200,
+      "Disposition": "KEEP_REFERENCE",
+      "Reason": "Open OneDrive/CBS provenance and comparison until .10248 image available",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "4BB7038FBC5365A6775CD1023A4694F7EE5D55A48F8EECFC3EF28439C8B0052D"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Edge.wim",
+      "Bytes": 180196966,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "1F0BEA8F9544226697BB7E43E026EE5E7812FE10"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Edge-WebView-FOD-Package-amd64.cab",
+      "Bytes": 203324927,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "5C1606450519A7BE2C7EF34CBAC017623C78E0D2"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Win4-Feature.ESD",
+      "Bytes": 169257884,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "6E1792CCA7BDC69630864F507184167D1C1C2F0C"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-Client-Desktop-Required-Package.ESD",
+      "Bytes": 814894129,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "74CD7DC782926A4BCE55345D8E28F8FF3F8568FE"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD",
+      "Bytes": 196084750,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "AAE799D12C95631C2FB71DF93BD61F326F29F865"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-Client-Features-Package.ESD",
+      "Bytes": 262234048,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "331FBD10A4A094EAFEDF3E8E2C0B8FF91E265B28"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "D2CE2143500BE7A2F37327FED6E9E3E888023233"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-EditionPack-Professional-Package.ESD",
+      "Bytes": 154687954,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "57FA709C95CCAF3A63ECBD30BC519DD4F81B98FB"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "11524FD75511396F81A33FF251F446EE2E9720EA"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "424B9AC704521B4780DDDAFC43FE6C0D939B205E"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\professional_en-us.esd",
+      "Bytes": 553783259,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "98014C58AFBD29A57AED4F5EB6819F5CC5BCE4A4"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Windows11.0-KB5043080-x64.msu",
+      "Bytes": 533761740,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "953449672073F8FB99BADB4CC6D5D7849B9C83E8"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Windows11.0-KB5135566-x64.msu",
+      "Bytes": 4826923647,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "3252A3D27B5F97CC344B68F79473BC2E82CAC65D"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Windows11.0-KB5135568-x64.cab",
+      "Bytes": 213942192,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "F36D5455EB0184D862243EF2F27BE32AE2405886"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Windows11.0-KB5137299-x64-NDP481.cab",
+      "Bytes": 106487352,
+      "Disposition": "KEEP_ACTIVE",
+      "Reason": "OP14 verified .10248 current payload",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "3713B1ADD8E422F548A8AD47E75862B49760C06A"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\ISOFOLDER\\sources\\boot.wim",
+      "Bytes": 821601077,
+      "Disposition": "KEEP_REFERENCE",
+      "Reason": "Matched Setup baseline, both PE/Setup indices; timing analysis pending",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "465AA39E91C94009225A79FD582976D9FDB654EEC75D314C100ADFB6984CEA8A"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R043_PREMAX_P1_20261112\\OwnedEvidence\\CBS_Hives_Snapshot\\COMPONENTS",
+      "Bytes": 54788096,
+      "Disposition": "KEEP_REFERENCE",
+      "Reason": "Unique raw CBS ownership/OneDrive evidence for open analysis",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "8ECC9B23E473BB6EFDF2F99CE79EEB6B2D4DE23A8A1BCA98469383525AE90B5F"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R043_PREMAX_P1_20261112\\OwnedEvidence\\CBS_Hives_Snapshot\\SOFTWARE",
+      "Bytes": 76808192,
+      "Disposition": "KEEP_REFERENCE",
+      "Reason": "Unique raw CBS ownership/OneDrive evidence for open analysis",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "11A0BA6922DB57A796A9DDF1D74644A9514B62D3632BC7218C824F16A38BBABF"
+      ]
+    }
+  ],
+  "ReparseSkipped": [
+    "C:\\work\\E2E\\_C33_R4_FreshUUP_26200.9550\\SupervisorWave3S13R129_20261012_073202_108_1998a3e7\\GuardA",
+    "C:\\work\\E2E\\_C33_R4_FreshUUP_26200.9550\\SupervisorWave2IndependentR67_20261011_075146_792_1d0eeae3\\junction-protected-alias",
+    "C:\\work\\E2E\\_C33_R4_FreshUUP_26200.9550\\SupervisorWave2IndependentR67_20261011_075146_792_1d0eeae3\\junction-root-alias",
+    "C:\\work\\E2E\\_C33_R4_FreshUUP_26200.9550\\SupervisorWave2IndependentR67_20261011_075146_792_1d0eeae3\\owned\\inert\\junction-to-foreign",
+    "C:\\work\\E2E\\_C33_R4_FreshUUP_26200.9550\\SupervisorWave2IndependentR67_20261011_075146_792_1d0eeae3\\owned\\inert\\symlink-to-foreign",
+    "C:\\work\\E2E\\_C33_R4_FreshUUP_26200.9550\\SupervisorWave2IndependentR67_20261011_075146_792_1d0eeae3\\owned\\inert\\symlink-to-foreign-file.txt",
+    "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\PREMAX-work\\R009_V61_OfflinePreflight\\UUP\\BlueLite_Logs"
+  ],
+  "ActiveCount": 129,
+  "ActiveBytes": 9066284266,
+  "ActiveLedgerSHA256": "47A5F8A90BAE6F9B706F340BA7A4082F8D58958799438790DAEA0DF284A71A86",
+  "SourceChecks": [
+    {
+      "Path": "C:\\work\\_UUP\\R055_PREMAX_Universal_26300x_OP10_v2\\BlueLite_PRE_MAX_26300x_R055_OP10_v2.zip",
+      "SHA": "49C20440C461D5218F202780DC6D9DE404950307C1B87F99D423894F46493208"
+    },
+    {
+      "Path": "C:\\work\\_UUP\\_UUP_Originals\\26300.10248_amd64_en-us_professional_ece31378_convert.zip",
+      "SHA": "D1DD29C8DF7DE82D6B5C2B94249E72ED32D8A222C77434212D414E1F4C99A46C"
+    },
+    {
+      "Path": "C:\\work\\_UUP\\_UUP_Originals\\26300.10248_files\\Files_List.txt",
+      "SHA": "47450B8E4497B3C0BA18C444E88DF8B997C9C3852B0F89AD3038CC059264C377"
+    },
+    {
+      "Path": "C:\\work\\_UUP\\_UUP_Originals\\26300.10248_files\\SHA-1_checksums_file.txt",
+      "SHA": "805D86721FAF6AAA3221CF061F8D3EC4367BF04C193D49442B25C3D9EEB2FDB0"
+    },
+    {
+      "Path": "C:\\work\\_UUP\\_UUP_Originals\\26300.10248_files\\File_renaming_script.cmd",
+      "SHA": "0ABEA295A8FE6E58ACF72AF1C148942E64FD673DA3651C57A64FF65F1760DD10"
+    }
+  ],
+  "Mounts": 0
+}
