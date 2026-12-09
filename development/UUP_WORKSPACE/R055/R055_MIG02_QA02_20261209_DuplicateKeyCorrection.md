@@ -1,0 +1,3 @@
+# MIG02 QA02 critical independent preflight correction
+
+PID1720 EXIT1 at PowerShell parser before executing any script statement: duplicate hash key Build (OS build and image-build status). No critical receipt created, no mutation. Correct field names to HostBuild and ImageBuild; rerun same read-only independent checks. Native full restored-tree PID7472 remains separate and is not rerun. After owner's Hyper-V installation/restart PID7092 confirmed Windows 11 Pro build26200, PS7.7.1 admin, Hyper-V Enabled, Default Switch, VM0, mounts0. NTLite explicitly deferred by owner, not a HOLD for this phase.
