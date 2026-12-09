@@ -1,0 +1,1 @@
+PID 6404 stopped before first hash comparison. PowerShell alias H resolved to Get-History. Only the new OP20 evidence directory was created. Resume only in this exact fresh directory after checking it is empty and ISO output absent. Use unambiguous Get-PinnedFileHash; no package or media work was performed.
