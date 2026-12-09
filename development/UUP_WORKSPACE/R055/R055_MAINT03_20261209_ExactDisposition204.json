@@ -1,0 +1,3612 @@
+{
+  "Status": "EXACT_LARGE_FILE_DISPOSITION_PLAN",
+  "PID": 2260,
+  "InventorySHA256": "25E32E68409268668B2B4D828AAA9A91A637B7502EBB0E05FE83867FCE3AC775",
+  "CurrentActiveReceiptSHA256": "47A5F8A90BAE6F9B706F340BA7A4082F8D58958799438790DAEA0DF284A71A86",
+  "CurrentActiveStage": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9",
+  "SourceProof": [
+    {
+      "Path": "C:\\work\\_UUP\\_UUP_Originals\\26300.10066_files\\Files_List.txt",
+      "SHA256": "C82139A5141246E0247D4E60CB8559E381FB60BE610DFC4E5A2BD9CBB57056F7",
+      "Rows": 98,
+      "LedgerSHA256": "DAD8A81DA86C494325E9C8465999AA6E4B22FC4841FD37847BBB8F6483C01028"
+    },
+    {
+      "Path": "C:\\work\\_UUP\\_UUP_Originals\\26300.10075_files\\Files_List.txt",
+      "SHA256": "8CA819829FC2FD458370F3B25504A42CB6197F69C9ABD00455B22634B7044022",
+      "Rows": 98,
+      "LedgerSHA256": "6B08CFB5BD22E534B7E137C2DCD1D774182695BC88549F3AD5FE869EEEC95C53"
+    },
+    {
+      "Path": "C:\\work\\_UUP\\_UUP_Originals\\26300.10248_files\\Files_List.txt",
+      "SHA256": "47450B8E4497B3C0BA18C444E88DF8B997C9C3852B0F89AD3038CC059264C377",
+      "Rows": 98,
+      "LedgerSHA256": "805D86721FAF6AAA3221CF061F8D3EC4367BF04C193D49442B25C3D9EEB2FDB0"
+    },
+    {
+      "Path": "C:\\work\\_UUP\\_UUP_Originals\\26300.9818_files\\Files_List.txt",
+      "SHA256": "62F6426AE2FCED8AFF5F7DF515D33763304D58B96DC029B6985F447DA05CF801",
+      "Rows": 98,
+      "LedgerSHA256": "C757AE7C250F25C1FFD265EECB140528EFAC51283558FCC699E182360EB632F4"
+    },
+    {
+      "Path": "C:\\work\\_UUP\\_UUP_Originals\\26300.9911_files\\Files_List.txt",
+      "SHA256": "39712444D6B84BD6B229EA205EEAA0B4AB4E13412213104A2E047823BFEF5F32",
+      "Rows": 98,
+      "LedgerSHA256": "0185BD31D9C1F470970DE3BE31BAE6D39D138D96F80260058C6B522CF057C74A"
+    },
+    {
+      "Path": "C:\\work\\_UUP\\_UUP_Originals\\26300.9974_files\\Files_List.txt",
+      "SHA256": "38828D329FBF2FA78734D25D8CEF0457510CB9A32FA381FAC3098B2DEE0AC700",
+      "Rows": 98,
+      "LedgerSHA256": "AA4D59C3E9A2698CFC76C66342A79057B9D13B258D6955D8F410EDBF98DB5429"
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+      "SHA256": "B0735FDEF8D8CA6250FBFB6F96C4D15C6A241DDC4FE8D82138571531F087312F",
+      "Rows": 98
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+      "SHA256": "D6A5CB76BD718FDDF9E1CD993F95BFF02032A4EE9A3AE0371EBA52F714B9C611",
+      "Rows": 32
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+      "SHA256": "F7733EEB5E42B7335C4A9AC6A6C994AA6C8403D1818C3D95AB4CEFD11EE8823A",
+      "Rows": 98
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+      "SHA256": "CBA7C1EF4A8D147DEBDE4F4ABF8EBFC6D189DF791231912D7445CC261CDF8E60",
+      "Rows": 32
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R41_CAB_References_26200.9550_cb4d2d02\\R41_ReferenceESDs_SHA256.csv",
+      "SHA256": "A923E84823FDB75D9E3E37C046F0926383D6576D8B05D83730B75BB50EF8E845",
+      "Rows": 70
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R90_CABRefs_ReferenceWim_26200.9711_85096553\\CAB_ReferenceESD_SHA256.csv",
+      "SHA256": "3A96BD9F53BF6C3CAED19C305977BD4859C12D7C4225C906D612AAFF2FA46E7B",
+      "Rows": 70
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\BlueLite_R85_UUP_SHA256.csv",
+      "SHA256": "ADFE47F542F26ED0134F229954CF0AA711AAD1DDBA3A0A3BC080AC4C7C9F770F",
+      "Rows": 129
+    },
+    {
+      "Path": "C:\\work\\logs\\R055_20261121\\OP05_20261208\\R055_OP05_NativeReferenceAudit.json",
+      "SHA256": "278077B4930EFC8A5222A81892CF4E867711216DD434E3CB8A576F16AD29C2BA",
+      "Rows": 89
+    }
+  ],
+  "Rows": [
+    {
+      "Path": "C:\\work\\_UUP\\R045_OP23_ExistingVM_BootBenchmark_10075\\R045_OP23_Installed10075_Temp80GiB.vhdx",
+      "Bytes": 14902362112,
+      "LastWriteUtc": "2026-11-21T05:01:55.5605931Z",
+      "Disposition": "DELETED_MAINT02",
+      "Algorithm": "",
+      "ExpectedHashes": [],
+      "Reason": "VM removal exact SHA/absence proof",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_InstalledBoot_9974_20261112\\R042_Installed26300_9974_SourceOwner.vhdx",
+      "Bytes": 14164164608,
+      "LastWriteUtc": "2026-11-12T11:27:11.0820607Z",
+      "Disposition": "DELETED_MAINT02",
+      "Algorithm": "",
+      "ExpectedHashes": [],
+      "Reason": "VM removal exact SHA/absence proof",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R054_Lab_20261121\\ISOFOLDER\\sources\\install.wim",
+      "Bytes": 7464800490,
+      "LastWriteUtc": "2026-11-21T21:45:32.4506291Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "E650C1729B8E705D7DE685D4098B9C75A9CE4D47050D6A779D6C723B47FBFEB0"
+      ],
+      "Reason": "R054 owned lab working image superseded by independent compact export",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\ISOFOLDER\\sources\\install.wim",
+      "Bytes": 7414889686,
+      "LastWriteUtc": "2026-11-21T21:00:37.6874920Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "99407C0AA99EC0A06355D8F5C23DBEEAD6E1A1D5F147771026AF48D4AD638916"
+      ],
+      "Reason": "R052 reconstructed source; R054/OP04/OP05 and OP07 complete downstream evidence; original catalogs retained",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\BlueLite_R033_reconstructed.baseline.wim",
+      "Bytes": 7413770610,
+      "LastWriteUtc": "2026-11-20T16:58:22.4659672Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "E344134F9BF4D325797F9FD054D4930C9D65974102B43F1889EC49CEC07A32E8"
+      ],
+      "Reason": "R045 OP25 terminal inventory and OP20/22/23/26 complete historical evidence",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R035_Universal_PREMAX_26300\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_fc76f92b\\BlueLite_R029_Outputs\\26300.9818.261025-0959.26H2_GE_RELEASE_SVC_PROD3_CLIENTPRO_OEMRET_X64FRE_EN-US.ISO",
+      "Bytes": 6749851648,
+      "LastWriteUtc": "2026-11-08T18:57:00.6879984Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "54719935DBB05261D562DE964635E934E1D066975E1AAB8334D67CF6F7EE2CEC"
+      ],
+      "Reason": "R038 OP49/54/133/140 and R045 OP25; former VM DVD now removed",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R045_OP22_SourceBoundISO_10075\\BlueLite_R045_26300.10075_Pro_x64_en-US_OP22_PREMAX_Setup.iso",
+      "Bytes": 6720886784,
+      "LastWriteUtc": "2026-11-21T03:33:02.2140455Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "6C5163EA6375F318A6A22D9BE63A6EDC96F8D64D50E6DEC0FA0B5E81610B51AA"
+      ],
+      "Reason": "R045 OP22/23/26 complete ISO/Setup/OOBE evidence",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_NoPrompt\\26300.9974.261109-0904.26H2_GE_RELEASE_SVC_PROD1_CLIENTPRO_OEMRET_X64FRE_EN-US.BlueLite.NoPrompt.TEST.iso",
+      "Bytes": 6686275584,
+      "LastWriteUtc": "2026-11-11T20:03:39.6331693Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "A3913F0133A0195622D3CA4FD89DDA1C2591E527C0FF46C3C777BBA76872E9BA"
+      ],
+      "Reason": "R042 OP72/125/136/138; former VM DVD now removed",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_NoPromptISO_9974_20261111\\26300.9974.261109-0904.26H2_GE_RELEASE_SVC_PROD1_CLIENTPRO_OEMRET_X64FRE_EN-US.BlueLite.NoPrompt.TEST.iso",
+      "Bytes": 6686253056,
+      "LastWriteUtc": "2026-11-11T16:55:12.0720208Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "B54FCE4FDA020D1D24FCD9D0D5E7AF2D5929E4DC63148570BDF659BA550A5CE9"
+      ],
+      "Reason": "R042 OP17/35, R043 OP182/184; former VM DVD now removed",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_WiFi_20261121\\work.wim",
+      "Bytes": 5710222310,
+      "LastWriteUtc": "2026-11-21T22:29:53.7342711Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "3A94668CD1C0205287D281089E4AF1154F4E96F2158FD3DDD361D811867C858F"
+      ],
+      "Reason": "R055 OP01 owned committed working image superseded by compact export/OP02",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R054_Lab_20261121\\W\\install.compact.wim",
+      "Bytes": 5667684206,
+      "LastWriteUtc": "2026-11-21T21:51:05.0764334Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "6F27F3E023487309D0236C7B3FCD902BE0F1730326925C54E4EA7BB800673D91"
+      ],
+      "Reason": "R054 OP04/05 and R055 OP01 superseded output",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R045_OP20_NativeGuard_10075\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_0f200001\\ISOFOLDER\\sources\\install.wim",
+      "Bytes": 5637707226,
+      "LastWriteUtc": "2026-11-21T02:55:02.7722965Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "C05CC3B53F73C905A38D22E1806EE7E47CD5D95D1FB57F81AC7A801480A90AF4"
+      ],
+      "Reason": "R045 OP20/22/23/26 exact WIM/ISO/boot evidence",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_Photos_20261121\\work.wim",
+      "Bytes": 5637163961,
+      "LastWriteUtc": "2026-11-21T22:50:05.5853558Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "CA8BC66E38A1B318455FA9C835466482F532401361565A5705AB539825D8A39A"
+      ],
+      "Reason": "R055 OP02 owned committed working image superseded by exact final WIM",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_WiFi_20261121\\install.R055.LZX.wim",
+      "Bytes": 5596636267,
+      "LastWriteUtc": "2026-11-21T22:35:04.0409607Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "6C1C578C67C97D1FE67D3A20068732DC219DEFBFB0BD50E6489DF9D8574024DB"
+      ],
+      "Reason": "R055 OP01 complete independent QA; OP02 supersedes",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_Photos_20261121\\install.R055.Photos.LZX.wim",
+      "Bytes": 5588286200,
+      "LastWriteUtc": "2026-11-21T22:55:17.9895823Z",
+      "Disposition": "KEEP_REFERENCE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "4BB7038FBC5365A6775CD1023A4694F7EE5D55A48F8EECFC3EF28439C8B0052D"
+      ],
+      "Reason": "Open OneDrive/CBS provenance and comparison until .10248 image available",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Windows11.0-KB5127936-x64.msu",
+      "Bytes": 4898703157,
+      "LastWriteUtc": "2026-10-26T09:51:10.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "50CAF2FE2BE948935A804656404D11F17929830B"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.9818_files"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Windows11.0-KB5132057-x64.msu",
+      "Bytes": 4848124495,
+      "LastWriteUtc": "2026-11-10T21:33:28.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "0137479511B622693BE649A28D734F8AEE005A4D",
+        "ED1098EC42ADE595190D4AF1134F9EA60CD242CA"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R043_OP173_10066_RenewedFour_20261117\\Windows11.0-KB5132057-x64.msu",
+      "Bytes": 4848124495,
+      "LastWriteUtc": "2026-11-17T14:09:17.7539467Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "0137479511B622693BE649A28D734F8AEE005A4D",
+        "ED1098EC42ADE595190D4AF1134F9EA60CD242CA"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Windows11.0-KB5132057-x64.msu",
+      "Bytes": 4848124495,
+      "LastWriteUtc": "2026-11-10T21:33:28.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "0137479511B622693BE649A28D734F8AEE005A4D",
+        "ED1098EC42ADE595190D4AF1134F9EA60CD242CA"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Windows11.0-KB5135566-x64.msu",
+      "Bytes": 4826923647,
+      "LastWriteUtc": "2026-12-05T21:12:07.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "3252A3D27B5F97CC344B68F79473BC2E82CAC65D"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Windows11.0-KB5132057-x64.msu",
+      "Bytes": 4755390029,
+      "LastWriteUtc": "2026-11-14T17:03:31.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "0137479511B622693BE649A28D734F8AEE005A4D",
+        "ED1098EC42ADE595190D4AF1134F9EA60CD242CA"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Windows11.0-KB5132061-x64.msu",
+      "Bytes": 4730812571,
+      "LastWriteUtc": "2026-11-09T12:23:18.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "AEDC878E9E078DF2EC7E2CFB98DD5B21831CDBCC"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.9974_files"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R054_Lab_20261121\\ISOFOLDER\\sources\\boot.wim",
+      "Bytes": 821601077,
+      "LastWriteUtc": "2026-11-21T20:59:38.0291201Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "465AA39E91C94009225A79FD582976D9FDB654EEC75D314C100ADFB6984CEA8A"
+      ],
+      "Reason": "Exact duplicate of retained R052 reference boot.wim",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\ISOFOLDER\\sources\\boot.wim",
+      "Bytes": 821601077,
+      "LastWriteUtc": "2026-11-21T20:59:38.0291201Z",
+      "Disposition": "KEEP_REFERENCE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "465AA39E91C94009225A79FD582976D9FDB654EEC75D314C100ADFB6984CEA8A"
+      ],
+      "Reason": "Matched Setup baseline, both PE/Setup indices; timing analysis pending",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\ISOFOLDER\\sources\\boot.wim",
+      "Bytes": 821456954,
+      "LastWriteUtc": "2026-11-20T17:02:28.1762774Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "1011FDF5528BEEF244477C60C33AFAEB29F122371AD1347F0FF1A69CE5AFADB7"
+      ],
+      "Reason": "R045 OP25 terminal inventory and OP22/23/26 historical evidence",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-Client-Desktop-Required-Package.ESD",
+      "Bytes": 814894129,
+      "LastWriteUtc": "2024-04-02T22:21:43.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "74CD7DC782926A4BCE55345D8E28F8FF3F8568FE"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-Client-Desktop-Required-Package.ESD",
+      "Bytes": 814894129,
+      "LastWriteUtc": "2024-04-02T22:21:43.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "74CD7DC782926A4BCE55345D8E28F8FF3F8568FE"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-Client-Desktop-Required-Package.ESD",
+      "Bytes": 814894129,
+      "LastWriteUtc": "2024-04-02T22:21:43.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "74CD7DC782926A4BCE55345D8E28F8FF3F8568FE"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-Client-Desktop-Required-Package.ESD",
+      "Bytes": 814894129,
+      "LastWriteUtc": "2024-04-02T22:21:43.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "74CD7DC782926A4BCE55345D8E28F8FF3F8568FE"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-Client-Desktop-Required-Package.ESD",
+      "Bytes": 814894129,
+      "LastWriteUtc": "2024-04-02T22:21:43.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "74CD7DC782926A4BCE55345D8E28F8FF3F8568FE"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-Client-Desktop-Required-Package.ESD",
+      "Bytes": 814894129,
+      "LastWriteUtc": "2024-04-02T22:21:43.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "74CD7DC782926A4BCE55345D8E28F8FF3F8568FE"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\temp\\winre.wim",
+      "Bytes": 789184823,
+      "LastWriteUtc": "2026-11-21T20:59:29.0479236Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "077695368D79E2DEAD42CA7168F928B89901B24BB02CBE5F08565DFC1DE611E9"
+      ],
+      "Reason": "R052 temporary Setup reconstruction input, OP04/05/06 and OP08 setup evidence retained; baseline boot.wim retained",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\professional_en-us.esd",
+      "Bytes": 553783259,
+      "LastWriteUtc": "2024-04-03T00:42:05.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "98014C58AFBD29A57AED4F5EB6819F5CC5BCE4A4"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\professional_en-us.esd",
+      "Bytes": 553783259,
+      "LastWriteUtc": "2024-04-03T00:42:05.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "98014C58AFBD29A57AED4F5EB6819F5CC5BCE4A4"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\professional_en-us.esd",
+      "Bytes": 553783259,
+      "LastWriteUtc": "2024-04-03T00:42:05.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "98014C58AFBD29A57AED4F5EB6819F5CC5BCE4A4"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\professional_en-us.esd",
+      "Bytes": 553783259,
+      "LastWriteUtc": "2024-04-03T00:42:05.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "98014C58AFBD29A57AED4F5EB6819F5CC5BCE4A4"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\professional_en-us.esd",
+      "Bytes": 553783259,
+      "LastWriteUtc": "2024-04-03T00:42:05.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "98014C58AFBD29A57AED4F5EB6819F5CC5BCE4A4"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\professional_en-us.esd",
+      "Bytes": 553783259,
+      "LastWriteUtc": "2024-04-03T00:42:05.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "98014C58AFBD29A57AED4F5EB6819F5CC5BCE4A4"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Windows11.0-KB5043080-x64.msu",
+      "Bytes": 533761740,
+      "LastWriteUtc": "2024-09-06T15:39:07.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "953449672073F8FB99BADB4CC6D5D7849B9C83E8"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Windows11.0-KB5043080-x64.msu",
+      "Bytes": 533761740,
+      "LastWriteUtc": "2024-09-06T15:39:07.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "953449672073F8FB99BADB4CC6D5D7849B9C83E8"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Windows11.0-KB5043080-x64.msu",
+      "Bytes": 533761740,
+      "LastWriteUtc": "2024-09-06T15:39:07.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "953449672073F8FB99BADB4CC6D5D7849B9C83E8"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Windows11.0-KB5043080-x64.msu",
+      "Bytes": 533761740,
+      "LastWriteUtc": "2024-09-06T15:39:07.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "953449672073F8FB99BADB4CC6D5D7849B9C83E8"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Windows11.0-KB5043080-x64.msu",
+      "Bytes": 533761740,
+      "LastWriteUtc": "2024-09-06T15:39:07.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "953449672073F8FB99BADB4CC6D5D7849B9C83E8"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Windows11.0-KB5043080-x64.msu",
+      "Bytes": 533761740,
+      "LastWriteUtc": "2024-09-06T15:39:07.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "953449672073F8FB99BADB4CC6D5D7849B9C83E8"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-Client-Features-Package.ESD",
+      "Bytes": 262234048,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "331FBD10A4A094EAFEDF3E8E2C0B8FF91E265B28"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-Client-Features-Package.ESD",
+      "Bytes": 262234048,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "331FBD10A4A094EAFEDF3E8E2C0B8FF91E265B28"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-Client-Features-Package.ESD",
+      "Bytes": 262234048,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "331FBD10A4A094EAFEDF3E8E2C0B8FF91E265B28"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-Client-Features-Package.ESD",
+      "Bytes": 262234048,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "331FBD10A4A094EAFEDF3E8E2C0B8FF91E265B28"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-Client-Features-Package.ESD",
+      "Bytes": 262234048,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "331FBD10A4A094EAFEDF3E8E2C0B8FF91E265B28"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-Client-Features-Package.ESD",
+      "Bytes": 262234048,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "331FBD10A4A094EAFEDF3E8E2C0B8FF91E265B28"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\temp\\Microsoft-Edge-WebView-FOD-Package-amd64.ESD",
+      "Bytes": 260503001,
+      "LastWriteUtc": "2026-11-20T16:41:38.9849884Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "0714FAC85EEE8C5FF4F1835752CF4667B0B371508EA2295AC08AC8D3BE0BF338"
+      ],
+      "Reason": "Owned completed/historical failed converter temporary derived CAB-to-ESD reference; R045 OP20/22/23/25 or R031 native HOLD/evidence retained; regenerable from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\temp\\Microsoft-Edge-WebView-FOD-Package-amd64.ESD",
+      "Bytes": 260502881,
+      "LastWriteUtc": "2026-11-21T20:37:55.4018879Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "8972D333B0601ABDF97120B7CBCC682883AA374DA88B5AD8EA7848B67C0E3251"
+      ],
+      "Reason": "Exact OP05 analyzed derived ESD provider; no current source dependency; regenerate from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R031_Universal_PREMAX_Master\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_eb8cfc47\\temp\\Microsoft-Edge-WebView-FOD-Package-amd64.ESD",
+      "Bytes": 260502688,
+      "LastWriteUtc": "2026-11-07T22:17:25.2900574Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "BA36C79941DE4BB052FD7CF97E37455C3CDF4241E02BDBFFA1C7AF5585EA4322"
+      ],
+      "Reason": "Owned completed/historical failed converter temporary derived CAB-to-ESD reference; R045 OP20/22/23/25 or R031 native HOLD/evidence retained; regenerable from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Windows11.0-KB5133853-x64.cab",
+      "Bytes": 259351596,
+      "LastWriteUtc": "2026-11-14T12:59:37.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "78962D5588904D315DE83649140204B55A3B580E",
+        "E8FFB67BF58EE807DCB9A42BE1C03BF20A7FFD4C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Windows11.0-KB5132060-x64.cab",
+      "Bytes": 255471650,
+      "LastWriteUtc": "2026-11-09T02:36:00.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "9E3F9F7599CE9BA0650A4C13AE9037B107749739"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.9974_files"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Windows11.0-KB5130881-x64.cab",
+      "Bytes": 219523807,
+      "LastWriteUtc": "2026-10-24T14:28:52.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "1C36FFFF06FB2D03785014B0F67F0C6E8470E7CD"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.9818_files"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Windows11.0-KB5135568-x64.cab",
+      "Bytes": 213942192,
+      "LastWriteUtc": "2026-12-05T06:17:40.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "F36D5455EB0184D862243EF2F27BE32AE2405886"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Edge-WebView-FOD-Package-amd64.cab",
+      "Bytes": 203324927,
+      "LastWriteUtc": "2024-04-02T22:21:43.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "5C1606450519A7BE2C7EF34CBAC017623C78E0D2"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Edge-WebView-FOD-Package-amd64.cab",
+      "Bytes": 203324927,
+      "LastWriteUtc": "2024-04-02T22:21:43.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "5C1606450519A7BE2C7EF34CBAC017623C78E0D2"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Edge-WebView-FOD-Package-amd64.cab",
+      "Bytes": 203324927,
+      "LastWriteUtc": "2024-04-02T22:21:43.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "5C1606450519A7BE2C7EF34CBAC017623C78E0D2"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Edge-WebView-FOD-Package-amd64.cab",
+      "Bytes": 203324927,
+      "LastWriteUtc": "2024-04-02T22:21:43.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "5C1606450519A7BE2C7EF34CBAC017623C78E0D2"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Edge-WebView-FOD-Package-amd64.cab",
+      "Bytes": 203324927,
+      "LastWriteUtc": "2024-04-02T22:21:43.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "5C1606450519A7BE2C7EF34CBAC017623C78E0D2"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Edge-WebView-FOD-Package-amd64.cab",
+      "Bytes": 203324927,
+      "LastWriteUtc": "2024-04-02T22:21:43.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "5C1606450519A7BE2C7EF34CBAC017623C78E0D2"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Windows11.0-KB5133853-x64.cab",
+      "Bytes": 201835495,
+      "LastWriteUtc": "2026-11-09T06:34:09.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "78962D5588904D315DE83649140204B55A3B580E",
+        "E8FFB67BF58EE807DCB9A42BE1C03BF20A7FFD4C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Windows11.0-KB5133853-x64.cab",
+      "Bytes": 201835495,
+      "LastWriteUtc": "2026-11-09T06:34:09.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "78962D5588904D315DE83649140204B55A3B580E",
+        "E8FFB67BF58EE807DCB9A42BE1C03BF20A7FFD4C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R043_OP173_10066_RenewedFour_20261117\\Windows11.0-KB5133853-x64.cab",
+      "Bytes": 201835495,
+      "LastWriteUtc": "2026-11-17T14:07:46.9729123Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "78962D5588904D315DE83649140204B55A3B580E",
+        "E8FFB67BF58EE807DCB9A42BE1C03BF20A7FFD4C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD",
+      "Bytes": 196084750,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "AAE799D12C95631C2FB71DF93BD61F326F29F865"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD",
+      "Bytes": 196084750,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "AAE799D12C95631C2FB71DF93BD61F326F29F865"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD",
+      "Bytes": 196084750,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "AAE799D12C95631C2FB71DF93BD61F326F29F865"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD",
+      "Bytes": 196084750,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "AAE799D12C95631C2FB71DF93BD61F326F29F865"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD",
+      "Bytes": 196084750,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "AAE799D12C95631C2FB71DF93BD61F326F29F865"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD",
+      "Bytes": 196084750,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "AAE799D12C95631C2FB71DF93BD61F326F29F865"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Edge.wim",
+      "Bytes": 180196966,
+      "LastWriteUtc": "2024-04-03T00:42:08.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "1F0BEA8F9544226697BB7E43E026EE5E7812FE10"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Edge.wim",
+      "Bytes": 180196966,
+      "LastWriteUtc": "2024-04-03T00:42:08.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "1F0BEA8F9544226697BB7E43E026EE5E7812FE10"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Edge.wim",
+      "Bytes": 180196966,
+      "LastWriteUtc": "2024-04-03T00:42:08.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "1F0BEA8F9544226697BB7E43E026EE5E7812FE10"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Edge.wim",
+      "Bytes": 180196966,
+      "LastWriteUtc": "2024-04-03T00:42:08.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "1F0BEA8F9544226697BB7E43E026EE5E7812FE10"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Edge.wim",
+      "Bytes": 180196966,
+      "LastWriteUtc": "2024-04-03T00:42:08.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "1F0BEA8F9544226697BB7E43E026EE5E7812FE10"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Edge.wim",
+      "Bytes": 180196966,
+      "LastWriteUtc": "2024-04-03T00:42:08.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "1F0BEA8F9544226697BB7E43E026EE5E7812FE10"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Win4-Feature.ESD",
+      "Bytes": 169257884,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "6E1792CCA7BDC69630864F507184167D1C1C2F0C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Win4-Feature.ESD",
+      "Bytes": 169257884,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "6E1792CCA7BDC69630864F507184167D1C1C2F0C"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Win4-Feature.ESD",
+      "Bytes": 169257884,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "6E1792CCA7BDC69630864F507184167D1C1C2F0C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Win4-Feature.ESD",
+      "Bytes": 169257884,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "6E1792CCA7BDC69630864F507184167D1C1C2F0C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Win4-Feature.ESD",
+      "Bytes": 169257884,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "6E1792CCA7BDC69630864F507184167D1C1C2F0C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Win4-Feature.ESD",
+      "Bytes": 169257884,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "6E1792CCA7BDC69630864F507184167D1C1C2F0C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-EditionPack-Professional-Package.ESD",
+      "Bytes": 154687954,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "57FA709C95CCAF3A63ECBD30BC519DD4F81B98FB"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-EditionPack-Professional-Package.ESD",
+      "Bytes": 154687954,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "57FA709C95CCAF3A63ECBD30BC519DD4F81B98FB"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-EditionPack-Professional-Package.ESD",
+      "Bytes": 154687954,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "57FA709C95CCAF3A63ECBD30BC519DD4F81B98FB"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-EditionPack-Professional-Package.ESD",
+      "Bytes": 154687954,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "57FA709C95CCAF3A63ECBD30BC519DD4F81B98FB"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-EditionPack-Professional-Package.ESD",
+      "Bytes": 154687954,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "57FA709C95CCAF3A63ECBD30BC519DD4F81B98FB"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-EditionPack-Professional-Package.ESD",
+      "Bytes": 154687954,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "57FA709C95CCAF3A63ECBD30BC519DD4F81B98FB"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Windows11.0-KB5137299-x64-NDP481.cab",
+      "Bytes": 106487352,
+      "LastWriteUtc": "2026-12-05T00:35:37.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "3713B1ADD8E422F548A8AD47E75862B49760C06A"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Windows11.0-KB5127694-x64-NDP481.cab",
+      "Bytes": 105903786,
+      "LastWriteUtc": "2026-10-09T07:45:05.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "5400DE8FE035DCC582FC9D9DA1B69BCF801E786C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Windows11.0-KB5127694-x64-NDP481.cab",
+      "Bytes": 105903786,
+      "LastWriteUtc": "2026-10-09T07:45:05.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "5400DE8FE035DCC582FC9D9DA1B69BCF801E786C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Windows11.0-KB5127694-x64-NDP481.cab",
+      "Bytes": 105903786,
+      "LastWriteUtc": "2026-10-09T07:45:05.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "5400DE8FE035DCC582FC9D9DA1B69BCF801E786C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Windows11.0-KB5127694-x64-NDP481.cab",
+      "Bytes": 105903786,
+      "LastWriteUtc": "2026-10-09T07:45:05.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "5400DE8FE035DCC582FC9D9DA1B69BCF801E786C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Windows11.0-KB5127694-x64-NDP481.cab",
+      "Bytes": 105903786,
+      "LastWriteUtc": "2026-10-09T07:45:05.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "5400DE8FE035DCC582FC9D9DA1B69BCF801E786C"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Windows11.0-KB5127690-x64-NDP481.cab",
+      "Bytes": 96721052,
+      "LastWriteUtc": "2026-10-10T06:06:35.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "DF471A4AFB67951BB63997096995E87C91BBF1C8167424B90569AF8401C283A0"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\BlueLite_R85_UUP_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Windows11.0-KB5126052-x64-NDP481.cab",
+      "Bytes": 96649380,
+      "LastWriteUtc": "2026-08-26T18:25:17.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "D413BC5F91C7F37D2ACC5A9798C8F87A6EB53952"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "LastWriteUtc": "2024-04-02T22:21:45.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "D2CE2143500BE7A2F37327FED6E9E3E888023233"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "LastWriteUtc": "2024-04-02T22:21:45.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "D2CE2143500BE7A2F37327FED6E9E3E888023233"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "LastWriteUtc": "2024-04-02T22:21:45.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "D2CE2143500BE7A2F37327FED6E9E3E888023233"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "LastWriteUtc": "2024-04-02T22:21:45.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "D2CE2143500BE7A2F37327FED6E9E3E888023233"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "LastWriteUtc": "2024-04-02T22:21:45.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "D2CE2143500BE7A2F37327FED6E9E3E888023233"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "LastWriteUtc": "2024-04-02T22:21:45.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "D2CE2143500BE7A2F37327FED6E9E3E888023233"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "LastWriteUtc": "2024-04-02T22:21:45.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "C1F792C61FFDF08F7250F1023743B19585CEF7F865DB4F848057DD23284BC800"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\BlueLite_R85_UUP_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "LastWriteUtc": "2024-04-02T22:21:45.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "D2CE2143500BE7A2F37327FED6E9E3E888023233"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "LastWriteUtc": "2024-04-02T22:21:45.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "D2CE2143500BE7A2F37327FED6E9E3E888023233"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "LastWriteUtc": "2024-04-02T22:21:45.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "D2CE2143500BE7A2F37327FED6E9E3E888023233"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\temp\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.ESD",
+      "Bytes": 77161550,
+      "LastWriteUtc": "2026-11-21T20:38:01.0022437Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "BE9AD67BF3C40B380229471762562A80DC434CA921518EF825CBFA17E62AD9A5"
+      ],
+      "Reason": "Exact OP05 analyzed derived ESD provider; no current source dependency; regenerate from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\temp\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.ESD",
+      "Bytes": 77161547,
+      "LastWriteUtc": "2026-11-20T16:41:44.5018654Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "82B0CD148BB55879CC4CBB9F5DDC14AB348AC995AACF2721A789E868C6F106C8"
+      ],
+      "Reason": "Owned completed/historical failed converter temporary derived CAB-to-ESD reference; R045 OP20/22/23/25 or R031 native HOLD/evidence retained; regenerable from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R41_CAB_References_26200.9550_cb4d2d02\\ReferenceESDs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.ESD",
+      "Bytes": 77161453,
+      "LastWriteUtc": "2026-10-13T06:34:45.5476924Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "B904AC8D6B1F91A619952F17BA1A22496291842AF76CDB2FD6C8BA6769C6923A"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R41_CAB_References_26200.9550_cb4d2d02\\R41_ReferenceESDs_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R90_CABRefs_ReferenceWim_26200.9711_85096553\\References\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.ESD",
+      "Bytes": 77161449,
+      "LastWriteUtc": "2026-10-14T07:58:43.7721332Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "C5EA479C354C6B7B0420D92BB80183A0910229242568E13347A9DB19EAD96ABA"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R90_CABRefs_ReferenceWim_26200.9711_85096553\\CAB_ReferenceESD_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R031_Universal_PREMAX_Master\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_eb8cfc47\\temp\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.ESD",
+      "Bytes": 77161448,
+      "LastWriteUtc": "2026-11-07T22:17:30.7930650Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "85693BDF79205FEF1ADD9D43BF8FF531DE8800D87A1761A4F3190FC9D5491426"
+      ],
+      "Reason": "Owned completed/historical failed converter temporary derived CAB-to-ESD reference; R045 OP20/22/23/25 or R031 native HOLD/evidence retained; regenerable from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R043_PREMAX_P1_20261112\\OwnedEvidence\\CBS_Hives_Snapshot\\SOFTWARE",
+      "Bytes": 76808192,
+      "LastWriteUtc": "2026-11-12T21:30:05.5941782Z",
+      "Disposition": "KEEP_REFERENCE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "11A0BA6922DB57A796A9DDF1D74644A9514B62D3632BC7218C824F16A38BBABF"
+      ],
+      "Reason": "Unique raw CBS ownership/OneDrive evidence for open analysis",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_Stage1_S30_26300.9711_CBSOwnerAudit\\SOFTWARE.audit",
+      "Bytes": 76808192,
+      "LastWriteUtc": "2026-10-17T13:06:18.1834882Z",
+      "Disposition": "KEEP_REFERENCE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "C020CB4B6C043CE36AD4EABFBF97E43F009838ED61300DA8EBEAE6FFE8DAB9F4"
+      ],
+      "Reason": "Unique raw CBS ownership/OneDrive evidence for open analysis",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R043_PREMAX_P1_20261112\\OwnedEvidence\\CBS_HiveQuery\\SOFTWARE",
+      "Bytes": 76808192,
+      "LastWriteUtc": "2026-11-12T21:30:05.5941782Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "11A0BA6922DB57A796A9DDF1D74644A9514B62D3632BC7218C824F16A38BBABF"
+      ],
+      "Reason": "Exact duplicate historical CBS hive; keeper C:\\work\\_UUP\\R043_PREMAX_P1_20261112\\OwnedEvidence\\CBS_Hives_Snapshot\\SOFTWARE",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_Stage1_S31_26300.9711_OneDriveAMBER\\CBS_Audit\\SOFTWARE_PRE_AMBER.bin",
+      "Bytes": 76808192,
+      "LastWriteUtc": "2026-10-17T13:06:18.1834882Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "C020CB4B6C043CE36AD4EABFBF97E43F009838ED61300DA8EBEAE6FFE8DAB9F4"
+      ],
+      "Reason": "Exact duplicate historical CBS hive; keeper C:\\work\\E2E\\BlueLite_Stage1_S30_26300.9711_CBSOwnerAudit\\SOFTWARE.audit",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\ISOFOLDER\\sources\\sxs\\microsoft-windows-netfx3-ondemand-package~31bf3856ad364e35~amd64~~.cab",
+      "Bytes": 71321276,
+      "LastWriteUtc": "2024-04-01T09:44:25.5704583Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "DC3AF93AF5C64DC115409437D31018BAF2C3C46167806A599124BC905AE512F6"
+      ],
+      "Reason": "Historical Setup tree extracted NetFx3-on-demand copy; completed or retired converter media; not part of active .10248 stage",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\ISOFOLDER\\sources\\sxs\\microsoft-windows-netfx3-ondemand-package~31bf3856ad364e35~amd64~~.cab",
+      "Bytes": 71321276,
+      "LastWriteUtc": "2024-04-01T09:44:25.5704583Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "DC3AF93AF5C64DC115409437D31018BAF2C3C46167806A599124BC905AE512F6"
+      ],
+      "Reason": "Historical Setup tree extracted NetFx3-on-demand copy; completed or retired converter media; not part of active .10248 stage",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R031_Universal_PREMAX_Master\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_eb8cfc47\\ISOFOLDER\\sources\\sxs\\microsoft-windows-netfx3-ondemand-package~31bf3856ad364e35~amd64~~.cab",
+      "Bytes": 71321276,
+      "LastWriteUtc": "2024-04-01T09:44:25.5704583Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "DC3AF93AF5C64DC115409437D31018BAF2C3C46167806A599124BC905AE512F6"
+      ],
+      "Reason": "Historical Setup tree extracted NetFx3-on-demand copy; completed or retired converter media; not part of active .10248 stage",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\26200.9550_cb4d2d02_V31_Run1\\UUP_Source_WorkingCopy\\26200.9550.260920-1400.25H2_GE_RELEASE_SVC_PROD3_CLIENTPRO_OEMRET_X64FRE_EN-US\\sources\\sxs\\microsoft-windows-netfx3-ondemand-package~31bf3856ad364e35~amd64~~.cab",
+      "Bytes": 71321276,
+      "LastWriteUtc": "2024-04-01T09:44:25.5704583Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "DC3AF93AF5C64DC115409437D31018BAF2C3C46167806A599124BC905AE512F6"
+      ],
+      "Reason": "Historical Setup tree extracted NetFx3-on-demand copy; completed or retired converter media; not part of active .10248 stage",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_Stage1_S20_26300.9711_ConverterWorkspace\\26300.9711.261009-2244.26H2_GE_RELEASE_SVC_PROD1_CLIENTPRO_OEMRET_X64FRE_EN-US\\sources\\sxs\\microsoft-windows-netfx3-ondemand-package~31bf3856ad364e35~amd64~~.cab",
+      "Bytes": 71321276,
+      "LastWriteUtc": "2024-04-01T09:44:25.5704583Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "DC3AF93AF5C64DC115409437D31018BAF2C3C46167806A599124BC905AE512F6"
+      ],
+      "Reason": "Historical Setup tree extracted NetFx3-on-demand copy; completed or retired converter media; not part of active .10248 stage",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R054_Lab_20261121\\ISOFOLDER\\sources\\sxs\\microsoft-windows-netfx3-ondemand-package~31bf3856ad364e35~amd64~~.cab",
+      "Bytes": 71321276,
+      "LastWriteUtc": "2024-04-01T09:44:25.5704583Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "DC3AF93AF5C64DC115409437D31018BAF2C3C46167806A599124BC905AE512F6"
+      ],
+      "Reason": "Historical Setup tree extracted NetFx3-on-demand copy; completed or retired converter media; not part of active .10248 stage",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "71C4F62C5F5417025224BD390EAA9D5DF6779C3136A55C128C20AC0A8E61FC70"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\BlueLite_R85_UUP_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "11524FD75511396F81A33FF251F446EE2E9720EA"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "11524FD75511396F81A33FF251F446EE2E9720EA"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "11524FD75511396F81A33FF251F446EE2E9720EA"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "11524FD75511396F81A33FF251F446EE2E9720EA"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "11524FD75511396F81A33FF251F446EE2E9720EA"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "11524FD75511396F81A33FF251F446EE2E9720EA"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "11524FD75511396F81A33FF251F446EE2E9720EA"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "11524FD75511396F81A33FF251F446EE2E9720EA"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "LastWriteUtc": "2024-04-02T22:21:46.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "11524FD75511396F81A33FF251F446EE2E9720EA"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\temp\\Microsoft-Windows-SenseClient-Fod-Package-amd64.ESD",
+      "Bytes": 63723391,
+      "LastWriteUtc": "2026-11-20T16:41:48.1963524Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "3F9B26D0EDAB1B27D2CAF71E944B762DED5D6D74E202C0DAE92B490CD5442ADD"
+      ],
+      "Reason": "Owned completed/historical failed converter temporary derived CAB-to-ESD reference; R045 OP20/22/23/25 or R031 native HOLD/evidence retained; regenerable from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R90_CABRefs_ReferenceWim_26200.9711_85096553\\References\\Microsoft-Windows-SenseClient-Fod-Package-amd64.ESD",
+      "Bytes": 63723365,
+      "LastWriteUtc": "2026-10-14T07:58:47.1697183Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "3CEECD1C48FF334756A1A63E7415379217965E8ECC6582B2C2B11E7F7EAAF1FF"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R90_CABRefs_ReferenceWim_26200.9711_85096553\\CAB_ReferenceESD_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\temp\\Microsoft-Windows-SenseClient-Fod-Package-amd64.ESD",
+      "Bytes": 63723322,
+      "LastWriteUtc": "2026-11-21T20:38:04.6525852Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "2F9DE79A9224213E2102C24A837CCE9FC8BC748B89796861E594150654D57E48"
+      ],
+      "Reason": "Exact OP05 analyzed derived ESD provider; no current source dependency; regenerate from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R031_Universal_PREMAX_Master\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_eb8cfc47\\temp\\Microsoft-Windows-SenseClient-Fod-Package-amd64.ESD",
+      "Bytes": 63723260,
+      "LastWriteUtc": "2026-11-07T22:17:34.3206442Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "2C51F86B5DF4F0AB56CEE6C3E965D9DFCC1C4DE4D8EDF2F4CBC0CEE067ED3E3D"
+      ],
+      "Reason": "Owned completed/historical failed converter temporary derived CAB-to-ESD reference; R045 OP20/22/23/25 or R031 native HOLD/evidence retained; regenerable from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R41_CAB_References_26200.9550_cb4d2d02\\ReferenceESDs\\Microsoft-Windows-SenseClient-Fod-Package-amd64.ESD",
+      "Bytes": 63723251,
+      "LastWriteUtc": "2026-10-13T06:34:49.0896529Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "654B228066CB6CF028760391276EC58B5087588993A7374FB6FB3B0DC53C353F"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R41_CAB_References_26200.9550_cb4d2d02\\R41_ReferenceESDs_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\temp\\Microsoft-Windows-Hello-Face-Package-amd64.ESD",
+      "Bytes": 61524573,
+      "LastWriteUtc": "2026-11-20T16:41:41.5518151Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "48E701609956352458E853D316A06954488376D36E2C6DACC57C29F884E18ABF"
+      ],
+      "Reason": "Owned completed/historical failed converter temporary derived CAB-to-ESD reference; R045 OP20/22/23/25 or R031 native HOLD/evidence retained; regenerable from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\temp\\Microsoft-Windows-Hello-Face-Package-amd64.ESD",
+      "Bytes": 61524541,
+      "LastWriteUtc": "2026-11-21T20:37:57.9354533Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "D2CE29175B096775B99FFB1FDD096693354E5B3357AD1A2E91C1D858DE05D7AE"
+      ],
+      "Reason": "Exact OP05 analyzed derived ESD provider; no current source dependency; regenerate from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R41_CAB_References_26200.9550_cb4d2d02\\ReferenceESDs\\Microsoft-Windows-Hello-Face-Package-amd64.ESD",
+      "Bytes": 61524537,
+      "LastWriteUtc": "2026-10-13T06:34:42.6785389Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "5B1B7DF0F0C3CCB4BB15DF6A9E12DAF9A5A5CA756C7CA9C0536CF6F8E4A6CE2F"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R41_CAB_References_26200.9550_cb4d2d02\\R41_ReferenceESDs_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R90_CABRefs_ReferenceWim_26200.9711_85096553\\References\\Microsoft-Windows-Hello-Face-Package-amd64.ESD",
+      "Bytes": 61524529,
+      "LastWriteUtc": "2026-10-14T07:58:41.0545066Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "D98267A2818D2D522BD5C415BFB68E8266D9CDB535D376039B1BFD7AEADD1C78"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R90_CABRefs_ReferenceWim_26200.9711_85096553\\CAB_ReferenceESD_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R031_Universal_PREMAX_Master\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_eb8cfc47\\temp\\Microsoft-Windows-Hello-Face-Package-amd64.ESD",
+      "Bytes": 61524523,
+      "LastWriteUtc": "2026-11-07T22:17:27.9621688Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "4DFA3F2553E61DAF2894F63BB81A6C5A50930D3D5DEEA83A2DB3548086A39D1F"
+      ],
+      "Reason": "Owned completed/historical failed converter temporary derived CAB-to-ESD reference; R045 OP20/22/23/25 or R031 native HOLD/evidence retained; regenerable from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "5A83C4B23B9313A37F9EBE618351985120CD6042917A6576F078A9AD3E080514"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\BlueLite_R85_UUP_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\PREMAX-work\\R003_Universal26300_P0_MVP\\01_Inputs\\R003_S18_AppInstallerX64_001\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2026-10-31T12:26:58.6498981Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_Stage1_S20_26300.9711_ConverterWorkspace\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_Stage1_S06_26300_9711_2b22470a\\UUPs\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R041_FullBuild_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_20ac5d93\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "53EF2BC7185A6E303FDE1EC1EBA2D5484C850B24A557F14047BD29E6D27D9940"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\BlueLite_R85_UUP_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R34_D5_AppsOnly_26200.9550_cb4d2d02\\Payload\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "LastWriteUtc": "2024-02-06T20:04:04.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\AppsQueue.filtered.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\AppsQueue.filtered.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "19AF59CF4A0479BFD23B359232786BF9124C0D66E39EC300E7D7807FA37F2D54"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\BlueLite_R85_UUP_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "LastWriteUtc": "2024-04-02T22:21:44.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "LastWriteUtc": "2024-04-02T22:21:47.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "424B9AC704521B4780DDDAFC43FE6C0D939B205E"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "LastWriteUtc": "2024-04-02T22:21:47.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "424B9AC704521B4780DDDAFC43FE6C0D939B205E"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "LastWriteUtc": "2024-04-02T22:21:47.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "424B9AC704521B4780DDDAFC43FE6C0D939B205E"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "LastWriteUtc": "2024-04-02T22:21:47.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "424B9AC704521B4780DDDAFC43FE6C0D939B205E"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "LastWriteUtc": "2024-04-02T22:21:47.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "424B9AC704521B4780DDDAFC43FE6C0D939B205E"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "LastWriteUtc": "2024-04-02T22:21:47.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "B461A1A58792FC8DE9261A58AE91D709A0D326ED03C625570829C8FF9FD49D18"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\BlueLite_R85_UUP_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "LastWriteUtc": "2024-04-02T22:21:47.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "424B9AC704521B4780DDDAFC43FE6C0D939B205E"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "LastWriteUtc": "2024-04-02T22:21:47.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "424B9AC704521B4780DDDAFC43FE6C0D939B205E"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "LastWriteUtc": "2024-04-02T22:21:47.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "424B9AC704521B4780DDDAFC43FE6C0D939B205E"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "LastWriteUtc": "2024-04-02T22:21:47.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "424B9AC704521B4780DDDAFC43FE6C0D939B205E"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R043_PREMAX_P1_20261112\\OwnedEvidence\\CBS_Hives_Snapshot\\COMPONENTS",
+      "Bytes": 54788096,
+      "LastWriteUtc": "2026-11-12T21:39:15.0888129Z",
+      "Disposition": "KEEP_REFERENCE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "8ECC9B23E473BB6EFDF2F99CE79EEB6B2D4DE23A8A1BCA98469383525AE90B5F"
+      ],
+      "Reason": "Unique raw CBS ownership/OneDrive evidence for open analysis",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\temp\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.ESD",
+      "Bytes": 54231744,
+      "LastWriteUtc": "2026-11-20T16:41:45.5019804Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "80DF569832DAA0ABDF36CDA9738DFB6428F529E2258EFA9716495B8F689D8C40"
+      ],
+      "Reason": "Owned completed/historical failed converter temporary derived CAB-to-ESD reference; R045 OP20/22/23/25 or R031 native HOLD/evidence retained; regenerable from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\temp\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.ESD",
+      "Bytes": 54231688,
+      "LastWriteUtc": "2026-11-21T20:38:01.8689945Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "E8FE6C2591B3C6C0403C21870B4331E7B5A36FEBA87505AA366F5E3DB9EFD9B0"
+      ],
+      "Reason": "Exact OP05 analyzed derived ESD provider; no current source dependency; regenerate from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R031_Universal_PREMAX_Master\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_eb8cfc47\\temp\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.ESD",
+      "Bytes": 54231650,
+      "LastWriteUtc": "2026-11-07T22:17:31.6862641Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "8A3F5074F5F3E2CF55072815A7AA5AA68B70964BDF0CD7E95E413D12E1F61288"
+      ],
+      "Reason": "Owned completed/historical failed converter temporary derived CAB-to-ESD reference; R045 OP20/22/23/25 or R031 native HOLD/evidence retained; regenerable from original CAB",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R41_CAB_References_26200.9550_cb4d2d02\\ReferenceESDs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.ESD",
+      "Bytes": 54231628,
+      "LastWriteUtc": "2026-10-13T06:34:46.4425466Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "1BDA80553E1166F7360F15CF2A9548D702C37695AD8C446A4F6AA4A2726913C7"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R41_CAB_References_26200.9550_cb4d2d02\\R41_ReferenceESDs_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R90_CABRefs_ReferenceWim_26200.9711_85096553\\References\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.ESD",
+      "Bytes": 54231608,
+      "LastWriteUtc": "2026-10-14T07:58:44.6884314Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "A2B122C746196DF42F7BE7803A9AB5CA65E3D3AFBC75E74D84A88ADDDED5A25C"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R90_CABRefs_ReferenceWim_26200.9711_85096553\\CAB_ReferenceESD_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA256",
+      "ExpectedHashes": [
+        "C90776531D49B39AAAF3B3BE395CA92EAC6C424C1727558E9134D7E2FE7BB577"
+      ],
+      "Reason": "Historic exact reference/source manifest C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\BlueLite_R85_UUP_SHA256.csv",
+      "Authorities": []
+    },
+    {
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "DELETE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870"
+      ],
+      "Reason": "Retired historical source payload: exact original catalog identity or current duplicate; source provenance/old closure evidence retained; no live dependency",
+      "Authorities": [
+        "26300.10066_files",
+        "26300.10075_files",
+        "26300.10248_files",
+        "26300.9818_files",
+        "26300.9911_files",
+        "26300.9974_files",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26200.9550_cb4d2d02\\Queues\\WindowsQueue.original.txt",
+        "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\Queues\\WindowsQueue.original.txt",
+        "OP14 exact active payload ledger"
+      ]
+    },
+    {
+      "Path": "C:\\work\\_UUP\\temp\\R055_OP14_10248_20261209\\BlueLite_Work\\OP45_SourceOnly_26300_10248_ece31378_f688c13b\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10248_ece31378_d44b29c9\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "LastWriteUtc": "2024-04-02T22:21:40.0000000Z",
+      "Disposition": "KEEP_ACTIVE",
+      "Algorithm": "SHA1",
+      "ExpectedHashes": [
+        "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870"
+      ],
+      "Reason": "OP14 verified .10248 current payload",
+      "Authorities": []
+    }
+  ],
+  "Summary": [
+    {
+      "Disposition": "DELETE",
+      "Count": 178,
+      "Bytes": 133000864847
+    },
+    {
+      "Disposition": "DELETED_MAINT02",
+      "Count": 2,
+      "Bytes": 29066526720
+    },
+    {
+      "Disposition": "KEEP_ACTIVE",
+      "Count": 19,
+      "Bytes": 8649691092
+    },
+    {
+      "Disposition": "KEEP_REFERENCE",
+      "Count": 5,
+      "Bytes": 6618291757
+    }
+  ]
+}
