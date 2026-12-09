@@ -1,3 +1,25 @@
+# BlueLite v1.0 — sole live Current — R055 OP08 (2026-12-09)
+
+**R055 OP08 ISO_TARGET_CORRECTION / NATIVE_BUDGET_QA PASS · current owner objective COMPLETE bootable ISO approximately 5.5 decimal GB · ISO NOT_BUILT · old hard WIM gate SUPERSEDED.**
+
+Owner explicitly corrected target: ISO around 5.5 GB, not install.wim 5.5 GB; previous install.wim below 5 GB reported by owner, exact historical build/phase/compression/SHA not yet identified. Master §0T's separate approximately 5 GB final four-stage aspiration and 14.5–15.5 GB installed footprint remain recorded, Master and permanent Handoff unchanged. Prior R054/R055 hard WIM SIZE_HOLD and +88286200 B are erroneous active acceptance criteria, superseded, historical evidence preserved. No invented ISO tolerance. Preserve all original source, Setup both boot indexes, BIOS/UEFI and servicing/host floors; installed WinRE absent.
+
+**Corrected budget:** genuine .10066 R055 OP02 WIM 5588286200 B + actual Setup boot.wim 821601077 B + other 966 regular ISOFOLDER files 270547345 B = raw media-file projection 6680434622 B. Gap to nominal 5500000000 B is 1180434622 B before ISO overhead/dedup; illustrative WIM budget with unchanged remaining files 4407851578 B before overhead/dedup, NOT hard acceptance ceiling. Actual assembled ISO NOT_BUILT. OP07 three OneDriveSetup blobs 198314974 B hypothetical removal would still leave 982119648 B raw gap; all seven exploratory group union 256751860 B would still leave 923682762 B; neither is approved removal or measured saving. OP07 proof remains valid, priority OneDrive exact provenance retained. OP06 acquisition disposition remains closed, SAFE_SKIP_DOWNLOAD 0.
+
+**Actual defect:** protected R054 ZIP SHA256 627B1696C832C69E7379269D1632D5D1A79D3BC6EB595C0FCFF4337100DD8423; Engine/BlueLite/BlueLite_PreDebloatWim.ps1 lines 18,483,496–499 hard WIM gate and ISO refusal; real caller BlueLite_PatchConverter.ps1 line117. Do NOT run R054 as corrected version. Correct in NEW version only: remove erroneous hard WIM acceptance/refusal, keep real image integrity/identity/transaction/health gates, report actual assembled ISO bytes and separate functional certification. Compare transport ESD/LZMS separately with serviceable LZX master and real Setup/install compatibility; do not rename ESD to WIM. New code/ZIP NOT_BUILT.
+
+**Evidence:** [PRE](development/UUP_WORKSPACE/R055/R055_OP08_PRE_20261209_ISOTargetCorrection.md) e2b044ad2463be7505e28d4d659f9569d23a2b72; [POST](development/UUP_WORKSPACE/R055/R055_OP08_POST_20261209_ISOTargetCorrection.md) f541e70d211b4f8a2ffdcc930fb888ae10f0353e, exact readback. Native PID1048 EXIT0 SHA256 A410BC2F84340F93516A6AEEE09C4063F6BC080924684985F2765DE6582F9C53; QA01 PID6180 receipt serialization EXIT1 (zero-byte receipt preserved, journal 4ab8a18f81530070a5ff627d2d02bb36869afda2); independent QA02 PID6364 EXIT0 SHA256 D19EA9C15BE71EC4D23091064198E791CFAD5D7C6E60C139312C544FDC31F286, all 966 other filenames/sizes and original ZIP gate verified. Local C:\work\logs\R055_20261121\OP08_20261209\R055_OP08_NativeISOBudget.json and R055_OP08_IndependentISOBudgetQA_v2.json. Permanent Start correction blob a4556f31eb7c4f03a360ff63199433e950cb987f, Sources d1552aa90a558e3fe5c07e226c224a4b46593c92, Entry 110503ec883f689b92901e0a10c5ffb3691e245c, exact readbacks and old suffix preserved. Local README appended once 140395→142406 B SHA256 013BFD984CAA392CAC02652109AEF181A632EAD6FAD29092157F52F509AED857; fresh prefix/suffix QA PID5856 SHA256 24F6D7A7A9B9B97DC1A68B4E8DDDC1CCDFF661D9EFCF0C90D55A5B6647113A72.
+
+**Physical:** install.wim unchanged SHA256 4BB7038FBC5365A6775CD1023A4694F7EE5D55A48F8EECFC3EF28439C8B0052D; Setup boot unchanged SHA256 465AA39E91C94009225A79FD582976D9FDB654EEC75D314C100ADFB6984CEA8A; DISM0, VMs3 Off; all 33 original RDC blocks, C:\work-only unchanged. Original ZIPs and images untouched, no new download or large disposable, actual saved bytes 0. R055 ISO/VM/boot NOT_RUN. No new .9818 tests.
+
+## ONE NEXT
+
+Create new source-only corrected PRE_MAX version in NEW folder/ZIP, remove erroneous hard WIM gate, preserve real functional/integrity gates and actual ISO-size reporting, independently QA AST/manifests and positive/negative gate behavior. Identify exact historical sub-5GB WIM evidence and compare serviceable WIM versus separate supported transport ESD/LZMS plan, with dependency and Setup compatibility gates; no old ZIP/image mutation. OneDrive exact CBS/CU provenance remains priority subsequent contributor, not full solution. Per-operation PRE/readback → native → independent QA → POST/readback → Sources/Entry/local README prefix QA → Current CAS → protocol pause.
+
+---
+
+## Historical checkpoint through R055 OP07 (superseded by live header and ONE NEXT above)
+
 # BlueLite v1.0 — sole live Current — R055 OP07 (2026-12-09)
 
 **R055 OP07 COMPRESSED_CONTRIBUTOR_AUDIT PASS · OneDriveSetup priority dependency audit · SAFE_SKIP_DOWNLOAD 0 · last physical R055 OP02 SIZE_HOLD.**
