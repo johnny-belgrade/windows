@@ -1,0 +1,16 @@
+# R055 MAINT02 PREDELETE — three obsolete lab VM registrations and four exact disks
+
+Owner explicit 2026-12-09 authorization: zero VMs acceptable, recreate when needed. No current OP14 build/download or mount/VM process. Current unchanged OP14 6404d01abcade2163df8d01dca8b2f1212f408eb. Inventory PRE e1f8ed187d6ded9e6e65f677294db90dbb2e2587; native Inventory.json SHA256 25E32E68409268668B2B4D828AAA9A91A637B7502EBB0E05FE83867FCE3AC775. Native full VM recreation and compact config proof (including generation, memory, CPU, SecureBoot, boot order, networks, disks, DVDs and configuration locations) C:\work\logs\R055_20261121\MAINT01_20261209\VM-Recreation-Compact.json SHA256 A7027F72992CF7266E9BA07A29572417A0D45F5B33C2C14D3FA933D2C512F24F. Full native four-VHD inventory and exact SHA plan VM-DiskPlan.json SHA256 8A749ADB8A5E7C428057CF99429867EF3FF5994FAF05B692EED5C7222298A115, PID7516 EXIT0. All dynamic detached, no parent/child, no checkpoints, no links. Exact registrations:
+- BlueLite-R038-UEFI-Baseline c7536cc4-68f5-473a-9818-4053ba8794b2
+- BlueLite-R038-UEFI-SBOff-Control deb10ab5-3093-47a8-9a13-f3927446c606
+- BlueLite-R042-FullCMD-9974-Setup-20261111 7984d165-f71d-4db5-ad13-06f1558dccf3
+
+Exact disk deletion plan (no wildcard/recursive):
+| Path | Bytes | SHA256 |
+|---|---:|---|
+| C:\work\_UUP\R038_IsolatedBootBenchmark_26300\Guest_UEFI_Baseline\Guest_DynamicDisk.vhdx | 4194304 | C89B73984DA833ACF043353F9D3475B7B5B86B3C88E03DBE624095375CA891DD |
+| C:\work\_UUP\R038_IsolatedBootBenchmark_26300\Guest_UEFI_SBOff_Control\Guest_DynamicDisk.vhdx | 37748736 | 99126D8A6FCB08ECE6EEAB07572AFE9ECDE012035641876DFE2AB280020FEB09 |
+| C:\work\_UUP\R042_InstalledBoot_9974_20261112\R042_Installed26300_9974_SourceOwner.vhdx | 14164164608 | 83495CADF17B8B9F7D44084524C8C63008C0D98DCB57A997EF1F10E848ABCEDC |
+| C:\work\_UUP\R045_OP23_ExistingVM_BootBenchmark_10075\R045_OP23_Installed10075_Temp80GiB.vhdx | 14902362112 | 8DCDD364965BFE9C0D967B3A677F678E00F9BC06A98E4F248A910F70BCF76BF0 |
+
+Historical sufficient boot/installed OOBE evidence retained: R038 OP49/OP54/OP133/OP140, R042 OP125/OP136 and SHA-proven OOBE disk, R045 OP23/OP42A and independent Setup/OOBE timing JSONs; see BlueLite_Sources.md 0e861952ab3a66e9dfb8451a72d579956db02f55. Old VM DVD attachments were sole stated remaining dependency of three historical ISO files; detach by removing VM registrations, ISO deletion separately. No active upcoming dependency: next Build is genuine .10248. Recreate new Gen2/Gen1 as needed from later ISO, not old installed guest. Revalidate exact VM IDs/state/checkpoints, paths, no mounts, no reparse ancestors or hardlinks, VHD detached and no parents/children, plan SHA and fresh target hashes BEFORE mutation. Native Hyper-V Remove-VM exact IDs, then exact literal deletion of four independently verified disks, receipts after each item, free-space delta and independent absence, active OP14 keeper proof. If permission refusal or unexpected state HOLD, do not bypass. No other files deleted, no host Hyper-V feature changes.
