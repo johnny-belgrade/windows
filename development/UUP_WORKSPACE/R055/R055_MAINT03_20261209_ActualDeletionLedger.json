@@ -1,0 +1,1626 @@
+{
+  "NativeSHA256": "105CD385A5522DAEECB9864C6724DAD4ED4D3D58A3B76403231EDF843464A95D",
+  "records": [
+    {
+      "Action": "START",
+      "PID": 7352,
+      "PlanSHA": "4B04B8CD06BBD19C65B8015F14D6E42235CF699C781F65B9CAAF9B1E4E197346",
+      "Count": 178,
+      "BeforeFree": 124128776192,
+      "UTC": "2026-12-09T04:27:26.4554787Z"
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R054_Lab_20261121\\ISOFOLDER\\sources\\install.wim",
+      "Bytes": 7464800490,
+      "Algorithm": "SHA256",
+      "ActualSHA": "E650C1729B8E705D7DE685D4098B9C75A9CE4D47050D6A779D6C723B47FBFEB0",
+      "PID": 7352,
+      "Free": 131593580544
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\ISOFOLDER\\sources\\install.wim",
+      "Bytes": 7414889686,
+      "Algorithm": "SHA256",
+      "ActualSHA": "99407C0AA99EC0A06355D8F5C23DBEEAD6E1A1D5F147771026AF48D4AD638916",
+      "PID": 7352,
+      "Free": 139007913984
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\BlueLite_R033_reconstructed.baseline.wim",
+      "Bytes": 7413770610,
+      "Algorithm": "SHA256",
+      "ActualSHA": "E344134F9BF4D325797F9FD054D4930C9D65974102B43F1889EC49CEC07A32E8",
+      "PID": 7352,
+      "Free": 146421682176
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R035_Universal_PREMAX_26300\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_fc76f92b\\BlueLite_R029_Outputs\\26300.9818.261025-0959.26H2_GE_RELEASE_SVC_PROD3_CLIENTPRO_OEMRET_X64FRE_EN-US.ISO",
+      "Bytes": 6749851648,
+      "Algorithm": "SHA256",
+      "ActualSHA": "54719935DBB05261D562DE964635E934E1D066975E1AAB8334D67CF6F7EE2CEC",
+      "PID": 7352,
+      "Free": 153171525632
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R045_OP22_SourceBoundISO_10075\\BlueLite_R045_26300.10075_Pro_x64_en-US_OP22_PREMAX_Setup.iso",
+      "Bytes": 6720886784,
+      "Algorithm": "SHA256",
+      "ActualSHA": "6C5163EA6375F318A6A22D9BE63A6EDC96F8D64D50E6DEC0FA0B5E81610B51AA",
+      "PID": 7352,
+      "Free": 159892480000
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_NoPrompt\\26300.9974.261109-0904.26H2_GE_RELEASE_SVC_PROD1_CLIENTPRO_OEMRET_X64FRE_EN-US.BlueLite.NoPrompt.TEST.iso",
+      "Bytes": 6686275584,
+      "Algorithm": "SHA256",
+      "ActualSHA": "A3913F0133A0195622D3CA4FD89DDA1C2591E527C0FF46C3C777BBA76872E9BA",
+      "PID": 7352,
+      "Free": 166578757632
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_NoPromptISO_9974_20261111\\26300.9974.261109-0904.26H2_GE_RELEASE_SVC_PROD1_CLIENTPRO_OEMRET_X64FRE_EN-US.BlueLite.NoPrompt.TEST.iso",
+      "Bytes": 6686253056,
+      "Algorithm": "SHA256",
+      "ActualSHA": "B54FCE4FDA020D1D24FCD9D0D5E7AF2D5929E4DC63148570BDF659BA550A5CE9",
+      "PID": 7352,
+      "Free": 173264945152
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R055_WiFi_20261121\\work.wim",
+      "Bytes": 5710222310,
+      "Algorithm": "SHA256",
+      "ActualSHA": "3A94668CD1C0205287D281089E4AF1154F4E96F2158FD3DDD361D811867C858F",
+      "PID": 7352,
+      "Free": 178975170560
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R054_Lab_20261121\\W\\install.compact.wim",
+      "Bytes": 5667684206,
+      "Algorithm": "SHA256",
+      "ActualSHA": "6F27F3E023487309D0236C7B3FCD902BE0F1730326925C54E4EA7BB800673D91",
+      "PID": 7352,
+      "Free": 184642859008
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R045_OP20_NativeGuard_10075\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_0f200001\\ISOFOLDER\\sources\\install.wim",
+      "Bytes": 5637707226,
+      "Algorithm": "SHA256",
+      "ActualSHA": "C05CC3B53F73C905A38D22E1806EE7E47CD5D95D1FB57F81AC7A801480A90AF4",
+      "PID": 7352,
+      "Free": 190280568832
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R055_Photos_20261121\\work.wim",
+      "Bytes": 5637163961,
+      "Algorithm": "SHA256",
+      "ActualSHA": "CA8BC66E38A1B318455FA9C835466482F532401361565A5705AB539825D8A39A",
+      "PID": 7352,
+      "Free": 195917733888
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R055_WiFi_20261121\\install.R055.LZX.wim",
+      "Bytes": 5596636267,
+      "Algorithm": "SHA256",
+      "ActualSHA": "6C1C578C67C97D1FE67D3A20068732DC219DEFBFB0BD50E6489DF9D8574024DB",
+      "PID": 7352,
+      "Free": 201514373120
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Windows11.0-KB5127936-x64.msu",
+      "Bytes": 4898703157,
+      "Algorithm": "SHA1",
+      "ActualSHA": "50CAF2FE2BE948935A804656404D11F17929830B",
+      "PID": 7352,
+      "Free": 206413078528
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Windows11.0-KB5132057-x64.msu",
+      "Bytes": 4848124495,
+      "Algorithm": "SHA1",
+      "ActualSHA": "0137479511B622693BE649A28D734F8AEE005A4D",
+      "PID": 7352,
+      "Free": 211261206528
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R043_OP173_10066_RenewedFour_20261117\\Windows11.0-KB5132057-x64.msu",
+      "Bytes": 4848124495,
+      "Algorithm": "SHA1",
+      "ActualSHA": "0137479511B622693BE649A28D734F8AEE005A4D",
+      "PID": 7352,
+      "Free": 216109330432
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Windows11.0-KB5132057-x64.msu",
+      "Bytes": 4848124495,
+      "Algorithm": "SHA1",
+      "ActualSHA": "0137479511B622693BE649A28D734F8AEE005A4D",
+      "PID": 7352,
+      "Free": 220957523968
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Windows11.0-KB5132057-x64.msu",
+      "Bytes": 4755390029,
+      "Algorithm": "SHA1",
+      "ActualSHA": "ED1098EC42ADE595190D4AF1134F9EA60CD242CA",
+      "PID": 7352,
+      "Free": 225712390144
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Windows11.0-KB5132061-x64.msu",
+      "Bytes": 4730812571,
+      "Algorithm": "SHA1",
+      "ActualSHA": "AEDC878E9E078DF2EC7E2CFB98DD5B21831CDBCC",
+      "PID": 7352,
+      "Free": 230443200512
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R054_Lab_20261121\\ISOFOLDER\\sources\\boot.wim",
+      "Bytes": 821601077,
+      "Algorithm": "SHA256",
+      "ActualSHA": "465AA39E91C94009225A79FD582976D9FDB654EEC75D314C100ADFB6984CEA8A",
+      "PID": 7352,
+      "Free": 231264739328
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\ISOFOLDER\\sources\\boot.wim",
+      "Bytes": 821456954,
+      "Algorithm": "SHA256",
+      "ActualSHA": "1011FDF5528BEEF244477C60C33AFAEB29F122371AD1347F0FF1A69CE5AFADB7",
+      "PID": 7352,
+      "Free": 232086200320
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-Client-Desktop-Required-Package.ESD",
+      "Bytes": 814894129,
+      "Algorithm": "SHA1",
+      "ActualSHA": "74CD7DC782926A4BCE55345D8E28F8FF3F8568FE",
+      "PID": 7352,
+      "Free": 232901095424
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-Client-Desktop-Required-Package.ESD",
+      "Bytes": 814894129,
+      "Algorithm": "SHA1",
+      "ActualSHA": "74CD7DC782926A4BCE55345D8E28F8FF3F8568FE",
+      "PID": 7352,
+      "Free": 233715986432
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-Client-Desktop-Required-Package.ESD",
+      "Bytes": 814894129,
+      "Algorithm": "SHA1",
+      "ActualSHA": "74CD7DC782926A4BCE55345D8E28F8FF3F8568FE",
+      "PID": 7352,
+      "Free": 234530881536
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-Client-Desktop-Required-Package.ESD",
+      "Bytes": 814894129,
+      "Algorithm": "SHA1",
+      "ActualSHA": "74CD7DC782926A4BCE55345D8E28F8FF3F8568FE",
+      "PID": 7352,
+      "Free": 235345776640
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-Client-Desktop-Required-Package.ESD",
+      "Bytes": 814894129,
+      "Algorithm": "SHA1",
+      "ActualSHA": "74CD7DC782926A4BCE55345D8E28F8FF3F8568FE",
+      "PID": 7352,
+      "Free": 236160671744
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\temp\\winre.wim",
+      "Bytes": 789184823,
+      "Algorithm": "SHA256",
+      "ActualSHA": "077695368D79E2DEAD42CA7168F928B89901B24BB02CBE5F08565DFC1DE611E9",
+      "PID": 7352,
+      "Free": 236949860352
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\professional_en-us.esd",
+      "Bytes": 553783259,
+      "Algorithm": "SHA1",
+      "ActualSHA": "98014C58AFBD29A57AED4F5EB6819F5CC5BCE4A4",
+      "PID": 7352,
+      "Free": 237503639552
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\professional_en-us.esd",
+      "Bytes": 553783259,
+      "Algorithm": "SHA1",
+      "ActualSHA": "98014C58AFBD29A57AED4F5EB6819F5CC5BCE4A4",
+      "PID": 7352,
+      "Free": 238057422848
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\professional_en-us.esd",
+      "Bytes": 553783259,
+      "Algorithm": "SHA1",
+      "ActualSHA": "98014C58AFBD29A57AED4F5EB6819F5CC5BCE4A4",
+      "PID": 7352,
+      "Free": 238611206144
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\professional_en-us.esd",
+      "Bytes": 553783259,
+      "Algorithm": "SHA1",
+      "ActualSHA": "98014C58AFBD29A57AED4F5EB6819F5CC5BCE4A4",
+      "PID": 7352,
+      "Free": 239164989440
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\professional_en-us.esd",
+      "Bytes": 553783259,
+      "Algorithm": "SHA1",
+      "ActualSHA": "98014C58AFBD29A57AED4F5EB6819F5CC5BCE4A4",
+      "PID": 7352,
+      "Free": 239718772736
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Windows11.0-KB5043080-x64.msu",
+      "Bytes": 533761740,
+      "Algorithm": "SHA1",
+      "ActualSHA": "953449672073F8FB99BADB4CC6D5D7849B9C83E8",
+      "PID": 7352,
+      "Free": 240252534784
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Windows11.0-KB5043080-x64.msu",
+      "Bytes": 533761740,
+      "Algorithm": "SHA1",
+      "ActualSHA": "953449672073F8FB99BADB4CC6D5D7849B9C83E8",
+      "PID": 7352,
+      "Free": 240786296832
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Windows11.0-KB5043080-x64.msu",
+      "Bytes": 533761740,
+      "Algorithm": "SHA1",
+      "ActualSHA": "953449672073F8FB99BADB4CC6D5D7849B9C83E8",
+      "PID": 7352,
+      "Free": 241320058880
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Windows11.0-KB5043080-x64.msu",
+      "Bytes": 533761740,
+      "Algorithm": "SHA1",
+      "ActualSHA": "953449672073F8FB99BADB4CC6D5D7849B9C83E8",
+      "PID": 7352,
+      "Free": 241853820928
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Windows11.0-KB5043080-x64.msu",
+      "Bytes": 533761740,
+      "Algorithm": "SHA1",
+      "ActualSHA": "953449672073F8FB99BADB4CC6D5D7849B9C83E8",
+      "PID": 7352,
+      "Free": 242387582976
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-Client-Features-Package.ESD",
+      "Bytes": 262234048,
+      "Algorithm": "SHA1",
+      "ActualSHA": "331FBD10A4A094EAFEDF3E8E2C0B8FF91E265B28",
+      "PID": 7352,
+      "Free": 242649817088
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-Client-Features-Package.ESD",
+      "Bytes": 262234048,
+      "Algorithm": "SHA1",
+      "ActualSHA": "331FBD10A4A094EAFEDF3E8E2C0B8FF91E265B28",
+      "PID": 7352,
+      "Free": 242912051200
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-Client-Features-Package.ESD",
+      "Bytes": 262234048,
+      "Algorithm": "SHA1",
+      "ActualSHA": "331FBD10A4A094EAFEDF3E8E2C0B8FF91E265B28",
+      "PID": 7352,
+      "Free": 243174285312
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-Client-Features-Package.ESD",
+      "Bytes": 262234048,
+      "Algorithm": "SHA1",
+      "ActualSHA": "331FBD10A4A094EAFEDF3E8E2C0B8FF91E265B28",
+      "PID": 7352,
+      "Free": 243436515328
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-Client-Features-Package.ESD",
+      "Bytes": 262234048,
+      "Algorithm": "SHA1",
+      "ActualSHA": "331FBD10A4A094EAFEDF3E8E2C0B8FF91E265B28",
+      "PID": 7352,
+      "Free": 243698749440
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\temp\\Microsoft-Edge-WebView-FOD-Package-amd64.ESD",
+      "Bytes": 260503001,
+      "Algorithm": "SHA256",
+      "ActualSHA": "0714FAC85EEE8C5FF4F1835752CF4667B0B371508EA2295AC08AC8D3BE0BF338",
+      "PID": 7352,
+      "Free": 243959255040
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\temp\\Microsoft-Edge-WebView-FOD-Package-amd64.ESD",
+      "Bytes": 260502881,
+      "Algorithm": "SHA256",
+      "ActualSHA": "8972D333B0601ABDF97120B7CBCC682883AA374DA88B5AD8EA7848B67C0E3251",
+      "PID": 7352,
+      "Free": 244219760640
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R031_Universal_PREMAX_Master\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_eb8cfc47\\temp\\Microsoft-Edge-WebView-FOD-Package-amd64.ESD",
+      "Bytes": 260502688,
+      "Algorithm": "SHA256",
+      "ActualSHA": "BA36C79941DE4BB052FD7CF97E37455C3CDF4241E02BDBFFA1C7AF5585EA4322",
+      "PID": 7352,
+      "Free": 244480266240
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Windows11.0-KB5133853-x64.cab",
+      "Bytes": 259351596,
+      "Algorithm": "SHA1",
+      "ActualSHA": "78962D5588904D315DE83649140204B55A3B580E",
+      "PID": 7352,
+      "Free": 244739620864
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Windows11.0-KB5132060-x64.cab",
+      "Bytes": 255471650,
+      "Algorithm": "SHA1",
+      "ActualSHA": "9E3F9F7599CE9BA0650A4C13AE9037B107749739",
+      "PID": 7352,
+      "Free": 244995162112
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Windows11.0-KB5130881-x64.cab",
+      "Bytes": 219523807,
+      "Algorithm": "SHA1",
+      "ActualSHA": "1C36FFFF06FB2D03785014B0F67F0C6E8470E7CD",
+      "PID": 7352,
+      "Free": 245214687232
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Edge-WebView-FOD-Package-amd64.cab",
+      "Bytes": 203324927,
+      "Algorithm": "SHA1",
+      "ActualSHA": "5C1606450519A7BE2C7EF34CBAC017623C78E0D2",
+      "PID": 7352,
+      "Free": 245418012672
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Edge-WebView-FOD-Package-amd64.cab",
+      "Bytes": 203324927,
+      "Algorithm": "SHA1",
+      "ActualSHA": "5C1606450519A7BE2C7EF34CBAC017623C78E0D2",
+      "PID": 7352,
+      "Free": 245621338112
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Edge-WebView-FOD-Package-amd64.cab",
+      "Bytes": 203324927,
+      "Algorithm": "SHA1",
+      "ActualSHA": "5C1606450519A7BE2C7EF34CBAC017623C78E0D2",
+      "PID": 7352,
+      "Free": 245824663552
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Edge-WebView-FOD-Package-amd64.cab",
+      "Bytes": 203324927,
+      "Algorithm": "SHA1",
+      "ActualSHA": "5C1606450519A7BE2C7EF34CBAC017623C78E0D2",
+      "PID": 7352,
+      "Free": 246027988992
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Edge-WebView-FOD-Package-amd64.cab",
+      "Bytes": 203324927,
+      "Algorithm": "SHA1",
+      "ActualSHA": "5C1606450519A7BE2C7EF34CBAC017623C78E0D2",
+      "PID": 7352,
+      "Free": 246231310336
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Windows11.0-KB5133853-x64.cab",
+      "Bytes": 201835495,
+      "Algorithm": "SHA1",
+      "ActualSHA": "E8FFB67BF58EE807DCB9A42BE1C03BF20A7FFD4C",
+      "PID": 7352,
+      "Free": 246433148928
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Windows11.0-KB5133853-x64.cab",
+      "Bytes": 201835495,
+      "Algorithm": "SHA1",
+      "ActualSHA": "E8FFB67BF58EE807DCB9A42BE1C03BF20A7FFD4C",
+      "PID": 7352,
+      "Free": 246634983424
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R043_OP173_10066_RenewedFour_20261117\\Windows11.0-KB5133853-x64.cab",
+      "Bytes": 201835495,
+      "Algorithm": "SHA1",
+      "ActualSHA": "E8FFB67BF58EE807DCB9A42BE1C03BF20A7FFD4C",
+      "PID": 7352,
+      "Free": 246836822016
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD",
+      "Bytes": 196084750,
+      "Algorithm": "SHA1",
+      "ActualSHA": "AAE799D12C95631C2FB71DF93BD61F326F29F865",
+      "PID": 7352,
+      "Free": 247032909824
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD",
+      "Bytes": 196084750,
+      "Algorithm": "SHA1",
+      "ActualSHA": "AAE799D12C95631C2FB71DF93BD61F326F29F865",
+      "PID": 7352,
+      "Free": 247228997632
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD",
+      "Bytes": 196084750,
+      "Algorithm": "SHA1",
+      "ActualSHA": "AAE799D12C95631C2FB71DF93BD61F326F29F865",
+      "PID": 7352,
+      "Free": 247425085440
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD",
+      "Bytes": 196084750,
+      "Algorithm": "SHA1",
+      "ActualSHA": "AAE799D12C95631C2FB71DF93BD61F326F29F865",
+      "PID": 7352,
+      "Free": 247621173248
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-Client-Desktop-Required-WOW64-Package.ESD",
+      "Bytes": 196084750,
+      "Algorithm": "SHA1",
+      "ActualSHA": "AAE799D12C95631C2FB71DF93BD61F326F29F865",
+      "PID": 7352,
+      "Free": 247817261056
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Edge.wim",
+      "Bytes": 180196966,
+      "Algorithm": "SHA1",
+      "ActualSHA": "1F0BEA8F9544226697BB7E43E026EE5E7812FE10",
+      "PID": 7352,
+      "Free": 247997460480
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Edge.wim",
+      "Bytes": 180196966,
+      "Algorithm": "SHA1",
+      "ActualSHA": "1F0BEA8F9544226697BB7E43E026EE5E7812FE10",
+      "PID": 7352,
+      "Free": 248177659904
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Edge.wim",
+      "Bytes": 180196966,
+      "Algorithm": "SHA1",
+      "ActualSHA": "1F0BEA8F9544226697BB7E43E026EE5E7812FE10",
+      "PID": 7352,
+      "Free": 248357859328
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Edge.wim",
+      "Bytes": 180196966,
+      "Algorithm": "SHA1",
+      "ActualSHA": "1F0BEA8F9544226697BB7E43E026EE5E7812FE10",
+      "PID": 7352,
+      "Free": 248538054656
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Edge.wim",
+      "Bytes": 180196966,
+      "Algorithm": "SHA1",
+      "ActualSHA": "1F0BEA8F9544226697BB7E43E026EE5E7812FE10",
+      "PID": 7352,
+      "Free": 248718254080
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Win4-Feature.ESD",
+      "Bytes": 169257884,
+      "Algorithm": "SHA1",
+      "ActualSHA": "6E1792CCA7BDC69630864F507184167D1C1C2F0C",
+      "PID": 7352,
+      "Free": 248887513088
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Win4-Feature.ESD",
+      "Bytes": 169257884,
+      "Algorithm": "SHA1",
+      "ActualSHA": "6E1792CCA7BDC69630864F507184167D1C1C2F0C",
+      "PID": 7352,
+      "Free": 249056772096
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Win4-Feature.ESD",
+      "Bytes": 169257884,
+      "Algorithm": "SHA1",
+      "ActualSHA": "6E1792CCA7BDC69630864F507184167D1C1C2F0C",
+      "PID": 7352,
+      "Free": 249226031104
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Win4-Feature.ESD",
+      "Bytes": 169257884,
+      "Algorithm": "SHA1",
+      "ActualSHA": "6E1792CCA7BDC69630864F507184167D1C1C2F0C",
+      "PID": 7352,
+      "Free": 249395290112
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Win4-Feature.ESD",
+      "Bytes": 169257884,
+      "Algorithm": "SHA1",
+      "ActualSHA": "6E1792CCA7BDC69630864F507184167D1C1C2F0C",
+      "PID": 7352,
+      "Free": 249564549120
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-EditionPack-Professional-Package.ESD",
+      "Bytes": 154687954,
+      "Algorithm": "SHA1",
+      "ActualSHA": "57FA709C95CCAF3A63ECBD30BC519DD4F81B98FB",
+      "PID": 7352,
+      "Free": 249719238656
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-EditionPack-Professional-Package.ESD",
+      "Bytes": 154687954,
+      "Algorithm": "SHA1",
+      "ActualSHA": "57FA709C95CCAF3A63ECBD30BC519DD4F81B98FB",
+      "PID": 7352,
+      "Free": 249873928192
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-EditionPack-Professional-Package.ESD",
+      "Bytes": 154687954,
+      "Algorithm": "SHA1",
+      "ActualSHA": "57FA709C95CCAF3A63ECBD30BC519DD4F81B98FB",
+      "PID": 7352,
+      "Free": 250028617728
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-EditionPack-Professional-Package.ESD",
+      "Bytes": 154687954,
+      "Algorithm": "SHA1",
+      "ActualSHA": "57FA709C95CCAF3A63ECBD30BC519DD4F81B98FB",
+      "PID": 7352,
+      "Free": 250183307264
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-EditionPack-Professional-Package.ESD",
+      "Bytes": 154687954,
+      "Algorithm": "SHA1",
+      "ActualSHA": "57FA709C95CCAF3A63ECBD30BC519DD4F81B98FB",
+      "PID": 7352,
+      "Free": 250337996800
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Windows11.0-KB5127694-x64-NDP481.cab",
+      "Bytes": 105903786,
+      "Algorithm": "SHA1",
+      "ActualSHA": "5400DE8FE035DCC582FC9D9DA1B69BCF801E786C",
+      "PID": 7352,
+      "Free": 250443902976
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Windows11.0-KB5127694-x64-NDP481.cab",
+      "Bytes": 105903786,
+      "Algorithm": "SHA1",
+      "ActualSHA": "5400DE8FE035DCC582FC9D9DA1B69BCF801E786C",
+      "PID": 7352,
+      "Free": 250549805056
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Windows11.0-KB5127694-x64-NDP481.cab",
+      "Bytes": 105903786,
+      "Algorithm": "SHA1",
+      "ActualSHA": "5400DE8FE035DCC582FC9D9DA1B69BCF801E786C",
+      "PID": 7352,
+      "Free": 250655711232
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Windows11.0-KB5127694-x64-NDP481.cab",
+      "Bytes": 105903786,
+      "Algorithm": "SHA1",
+      "ActualSHA": "5400DE8FE035DCC582FC9D9DA1B69BCF801E786C",
+      "PID": 7352,
+      "Free": 250761617408
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Windows11.0-KB5127694-x64-NDP481.cab",
+      "Bytes": 105903786,
+      "Algorithm": "SHA1",
+      "ActualSHA": "5400DE8FE035DCC582FC9D9DA1B69BCF801E786C",
+      "PID": 7352,
+      "Free": 250867523584
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Windows11.0-KB5127690-x64-NDP481.cab",
+      "Bytes": 96721052,
+      "Algorithm": "SHA256",
+      "ActualSHA": "DF471A4AFB67951BB63997096995E87C91BBF1C8167424B90569AF8401C283A0",
+      "PID": 7352,
+      "Free": 250964242432
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Windows11.0-KB5126052-x64-NDP481.cab",
+      "Bytes": 96649380,
+      "Algorithm": "SHA1",
+      "ActualSHA": "D413BC5F91C7F37D2ACC5A9798C8F87A6EB53952",
+      "PID": 7352,
+      "Free": 251060895744
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "Algorithm": "SHA1",
+      "ActualSHA": "D2CE2143500BE7A2F37327FED6E9E3E888023233",
+      "PID": 7352,
+      "Free": 251146846208
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "Algorithm": "SHA1",
+      "ActualSHA": "D2CE2143500BE7A2F37327FED6E9E3E888023233",
+      "PID": 7352,
+      "Free": 251232796672
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "Algorithm": "SHA1",
+      "ActualSHA": "D2CE2143500BE7A2F37327FED6E9E3E888023233",
+      "PID": 7352,
+      "Free": 251318747136
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "Algorithm": "SHA1",
+      "ActualSHA": "D2CE2143500BE7A2F37327FED6E9E3E888023233",
+      "PID": 7352,
+      "Free": 251404697600
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "Algorithm": "SHA1",
+      "ActualSHA": "D2CE2143500BE7A2F37327FED6E9E3E888023233",
+      "PID": 7352,
+      "Free": 251490648064
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "Algorithm": "SHA256",
+      "ActualSHA": "C1F792C61FFDF08F7250F1023743B19585CEF7F865DB4F848057DD23284BC800",
+      "PID": 7352,
+      "Free": 251576598528
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "Algorithm": "SHA1",
+      "ActualSHA": "D2CE2143500BE7A2F37327FED6E9E3E888023233",
+      "PID": 7352,
+      "Free": 251662548992
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "Algorithm": "SHA1",
+      "ActualSHA": "D2CE2143500BE7A2F37327FED6E9E3E888023233",
+      "PID": 7352,
+      "Free": 251748495360
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-Client-Features-WOW64-Package.ESD",
+      "Bytes": 85948360,
+      "Algorithm": "SHA1",
+      "ActualSHA": "D2CE2143500BE7A2F37327FED6E9E3E888023233",
+      "PID": 7352,
+      "Free": 251834445824
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\temp\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.ESD",
+      "Bytes": 77161550,
+      "Algorithm": "SHA256",
+      "ActualSHA": "BE9AD67BF3C40B380229471762562A80DC434CA921518EF825CBFA17E62AD9A5",
+      "PID": 7352,
+      "Free": 251911610368
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\temp\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.ESD",
+      "Bytes": 77161547,
+      "Algorithm": "SHA256",
+      "ActualSHA": "82B0CD148BB55879CC4CBB9F5DDC14AB348AC995AACF2721A789E868C6F106C8",
+      "PID": 7352,
+      "Free": 251988774912
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R41_CAB_References_26200.9550_cb4d2d02\\ReferenceESDs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.ESD",
+      "Bytes": 77161453,
+      "Algorithm": "SHA256",
+      "ActualSHA": "B904AC8D6B1F91A619952F17BA1A22496291842AF76CDB2FD6C8BA6769C6923A",
+      "PID": 7352,
+      "Free": 252065939456
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R90_CABRefs_ReferenceWim_26200.9711_85096553\\References\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.ESD",
+      "Bytes": 77161449,
+      "Algorithm": "SHA256",
+      "ActualSHA": "C5EA479C354C6B7B0420D92BB80183A0910229242568E13347A9DB19EAD96ABA",
+      "PID": 7352,
+      "Free": 252143104000
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R031_Universal_PREMAX_Master\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_eb8cfc47\\temp\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.ESD",
+      "Bytes": 77161448,
+      "Algorithm": "SHA256",
+      "ActualSHA": "85693BDF79205FEF1ADD9D43BF8FF531DE8800D87A1761A4F3190FC9D5491426",
+      "PID": 7352,
+      "Free": 252220268544
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R043_PREMAX_P1_20261112\\OwnedEvidence\\CBS_HiveQuery\\SOFTWARE",
+      "Bytes": 76808192,
+      "Algorithm": "SHA256",
+      "ActualSHA": "11A0BA6922DB57A796A9DDF1D74644A9514B62D3632BC7218C824F16A38BBABF",
+      "PID": 7352,
+      "Free": 252297076736
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_Stage1_S31_26300.9711_OneDriveAMBER\\CBS_Audit\\SOFTWARE_PRE_AMBER.bin",
+      "Bytes": 76808192,
+      "Algorithm": "SHA256",
+      "ActualSHA": "C020CB4B6C043CE36AD4EABFBF97E43F009838ED61300DA8EBEAE6FFE8DAB9F4",
+      "PID": 7352,
+      "Free": 252373884928
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\ISOFOLDER\\sources\\sxs\\microsoft-windows-netfx3-ondemand-package~31bf3856ad364e35~amd64~~.cab",
+      "Bytes": 71321276,
+      "Algorithm": "SHA256",
+      "ActualSHA": "DC3AF93AF5C64DC115409437D31018BAF2C3C46167806A599124BC905AE512F6",
+      "PID": 7352,
+      "Free": 252445208576
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\ISOFOLDER\\sources\\sxs\\microsoft-windows-netfx3-ondemand-package~31bf3856ad364e35~amd64~~.cab",
+      "Bytes": 71321276,
+      "Algorithm": "SHA256",
+      "ActualSHA": "DC3AF93AF5C64DC115409437D31018BAF2C3C46167806A599124BC905AE512F6",
+      "PID": 7352,
+      "Free": 252516532224
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R031_Universal_PREMAX_Master\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_eb8cfc47\\ISOFOLDER\\sources\\sxs\\microsoft-windows-netfx3-ondemand-package~31bf3856ad364e35~amd64~~.cab",
+      "Bytes": 71321276,
+      "Algorithm": "SHA256",
+      "ActualSHA": "DC3AF93AF5C64DC115409437D31018BAF2C3C46167806A599124BC905AE512F6",
+      "PID": 7352,
+      "Free": 252587855872
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\26200.9550_cb4d2d02_V31_Run1\\UUP_Source_WorkingCopy\\26200.9550.260920-1400.25H2_GE_RELEASE_SVC_PROD3_CLIENTPRO_OEMRET_X64FRE_EN-US\\sources\\sxs\\microsoft-windows-netfx3-ondemand-package~31bf3856ad364e35~amd64~~.cab",
+      "Bytes": 71321276,
+      "Algorithm": "SHA256",
+      "ActualSHA": "DC3AF93AF5C64DC115409437D31018BAF2C3C46167806A599124BC905AE512F6",
+      "PID": 7352,
+      "Free": 252659175424
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_Stage1_S20_26300.9711_ConverterWorkspace\\26300.9711.261009-2244.26H2_GE_RELEASE_SVC_PROD1_CLIENTPRO_OEMRET_X64FRE_EN-US\\sources\\sxs\\microsoft-windows-netfx3-ondemand-package~31bf3856ad364e35~amd64~~.cab",
+      "Bytes": 71321276,
+      "Algorithm": "SHA256",
+      "ActualSHA": "DC3AF93AF5C64DC115409437D31018BAF2C3C46167806A599124BC905AE512F6",
+      "PID": 7352,
+      "Free": 252730499072
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R054_Lab_20261121\\ISOFOLDER\\sources\\sxs\\microsoft-windows-netfx3-ondemand-package~31bf3856ad364e35~amd64~~.cab",
+      "Bytes": 71321276,
+      "Algorithm": "SHA256",
+      "ActualSHA": "DC3AF93AF5C64DC115409437D31018BAF2C3C46167806A599124BC905AE512F6",
+      "PID": 7352,
+      "Free": 252801822720
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "Algorithm": "SHA256",
+      "ActualSHA": "71C4F62C5F5417025224BD390EAA9D5DF6779C3136A55C128C20AC0A8E61FC70",
+      "PID": 7352,
+      "Free": 252866224128
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "Algorithm": "SHA1",
+      "ActualSHA": "11524FD75511396F81A33FF251F446EE2E9720EA",
+      "PID": 7352,
+      "Free": 252930625536
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "Algorithm": "SHA1",
+      "ActualSHA": "11524FD75511396F81A33FF251F446EE2E9720EA",
+      "PID": 7352,
+      "Free": 252995026944
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "Algorithm": "SHA1",
+      "ActualSHA": "11524FD75511396F81A33FF251F446EE2E9720EA",
+      "PID": 7352,
+      "Free": 253058379776
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "Algorithm": "SHA1",
+      "ActualSHA": "11524FD75511396F81A33FF251F446EE2E9720EA",
+      "PID": 7352,
+      "Free": 253122781184
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "Algorithm": "SHA1",
+      "ActualSHA": "11524FD75511396F81A33FF251F446EE2E9720EA",
+      "PID": 7352,
+      "Free": 253187182592
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "Algorithm": "SHA1",
+      "ActualSHA": "11524FD75511396F81A33FF251F446EE2E9720EA",
+      "PID": 7352,
+      "Free": 253251584000
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "Algorithm": "SHA1",
+      "ActualSHA": "11524FD75511396F81A33FF251F446EE2E9720EA",
+      "PID": 7352,
+      "Free": 253315985408
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-amd64.cab",
+      "Bytes": 64398391,
+      "Algorithm": "SHA1",
+      "ActualSHA": "11524FD75511396F81A33FF251F446EE2E9720EA",
+      "PID": 7352,
+      "Free": 253380382720
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\temp\\Microsoft-Windows-SenseClient-Fod-Package-amd64.ESD",
+      "Bytes": 63723391,
+      "Algorithm": "SHA256",
+      "ActualSHA": "3F9B26D0EDAB1B27D2CAF71E944B762DED5D6D74E202C0DAE92B490CD5442ADD",
+      "PID": 7352,
+      "Free": 253444108288
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R90_CABRefs_ReferenceWim_26200.9711_85096553\\References\\Microsoft-Windows-SenseClient-Fod-Package-amd64.ESD",
+      "Bytes": 63723365,
+      "Algorithm": "SHA256",
+      "ActualSHA": "3CEECD1C48FF334756A1A63E7415379217965E8ECC6582B2C2B11E7F7EAAF1FF",
+      "PID": 7352,
+      "Free": 253507833856
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\temp\\Microsoft-Windows-SenseClient-Fod-Package-amd64.ESD",
+      "Bytes": 63723322,
+      "Algorithm": "SHA256",
+      "ActualSHA": "2F9DE79A9224213E2102C24A837CCE9FC8BC748B89796861E594150654D57E48",
+      "PID": 7352,
+      "Free": 253571559424
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R031_Universal_PREMAX_Master\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_eb8cfc47\\temp\\Microsoft-Windows-SenseClient-Fod-Package-amd64.ESD",
+      "Bytes": 63723260,
+      "Algorithm": "SHA256",
+      "ActualSHA": "2C51F86B5DF4F0AB56CEE6C3E965D9DFCC1C4DE4D8EDF2F4CBC0CEE067ED3E3D",
+      "PID": 7352,
+      "Free": 253635284992
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R41_CAB_References_26200.9550_cb4d2d02\\ReferenceESDs\\Microsoft-Windows-SenseClient-Fod-Package-amd64.ESD",
+      "Bytes": 63723251,
+      "Algorithm": "SHA256",
+      "ActualSHA": "654B228066CB6CF028760391276EC58B5087588993A7374FB6FB3B0DC53C353F",
+      "PID": 7352,
+      "Free": 253699010560
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\temp\\Microsoft-Windows-Hello-Face-Package-amd64.ESD",
+      "Bytes": 61524573,
+      "Algorithm": "SHA256",
+      "ActualSHA": "48E701609956352458E853D316A06954488376D36E2C6DACC57C29F884E18ABF",
+      "PID": 7352,
+      "Free": 253760536576
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\temp\\Microsoft-Windows-Hello-Face-Package-amd64.ESD",
+      "Bytes": 61524541,
+      "Algorithm": "SHA256",
+      "ActualSHA": "D2CE29175B096775B99FFB1FDD096693354E5B3357AD1A2E91C1D858DE05D7AE",
+      "PID": 7352,
+      "Free": 253822062592
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R41_CAB_References_26200.9550_cb4d2d02\\ReferenceESDs\\Microsoft-Windows-Hello-Face-Package-amd64.ESD",
+      "Bytes": 61524537,
+      "Algorithm": "SHA256",
+      "ActualSHA": "5B1B7DF0F0C3CCB4BB15DF6A9E12DAF9A5A5CA756C7CA9C0536CF6F8E4A6CE2F",
+      "PID": 7352,
+      "Free": 253883588608
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R90_CABRefs_ReferenceWim_26200.9711_85096553\\References\\Microsoft-Windows-Hello-Face-Package-amd64.ESD",
+      "Bytes": 61524529,
+      "Algorithm": "SHA256",
+      "ActualSHA": "D98267A2818D2D522BD5C415BFB68E8266D9CDB535D376039B1BFD7AEADD1C78",
+      "PID": 7352,
+      "Free": 253945114624
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R031_Universal_PREMAX_Master\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_eb8cfc47\\temp\\Microsoft-Windows-Hello-Face-Package-amd64.ESD",
+      "Bytes": 61524523,
+      "Algorithm": "SHA256",
+      "ActualSHA": "4DFA3F2553E61DAF2894F63BB81A6C5A50930D3D5DEEA83A2DB3548086A39D1F",
+      "PID": 7352,
+      "Free": 254006640640
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "Algorithm": "SHA1",
+      "ActualSHA": "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9",
+      "PID": 7352,
+      "Free": 254066675712
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "Algorithm": "SHA1",
+      "ActualSHA": "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9",
+      "PID": 7352,
+      "Free": 254126710784
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "Algorithm": "SHA1",
+      "ActualSHA": "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9",
+      "PID": 7352,
+      "Free": 254186741760
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "Algorithm": "SHA256",
+      "ActualSHA": "5A83C4B23B9313A37F9EBE618351985120CD6042917A6576F078A9AD3E080514",
+      "PID": 7352,
+      "Free": 254246776832
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "Algorithm": "SHA1",
+      "ActualSHA": "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9",
+      "PID": 7352,
+      "Free": 254306811904
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "Algorithm": "SHA1",
+      "ActualSHA": "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9",
+      "PID": 7352,
+      "Free": 254366846976
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "Algorithm": "SHA1",
+      "ActualSHA": "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9",
+      "PID": 7352,
+      "Free": 254426882048
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "Algorithm": "SHA1",
+      "ActualSHA": "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9",
+      "PID": 7352,
+      "Free": 254486917120
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-Hello-Face-Package-amd64.cab",
+      "Bytes": 60031063,
+      "Algorithm": "SHA1",
+      "ActualSHA": "88AAD713D7C78DE3EC3FADBAA5C1040217925EB9",
+      "PID": 7352,
+      "Free": 254546952192
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\PREMAX-work\\R003_Universal26300_P0_MVP\\01_Inputs\\R003_S18_AppInstallerX64_001\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA1",
+      "ActualSHA": "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D",
+      "PID": 7352,
+      "Free": 254606168064
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_Stage1_S20_26300.9711_ConverterWorkspace\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA1",
+      "ActualSHA": "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D",
+      "PID": 7352,
+      "Free": 254665383936
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA1",
+      "ActualSHA": "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D",
+      "PID": 7352,
+      "Free": 254724599808
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_Stage1_S06_26300_9711_2b22470a\\UUPs\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA1",
+      "ActualSHA": "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D",
+      "PID": 7352,
+      "Free": 254783815680
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R041_FullBuild_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_20ac5d93\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA1",
+      "ActualSHA": "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D",
+      "PID": 7352,
+      "Free": 254843031552
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA1",
+      "ActualSHA": "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D",
+      "PID": 7352,
+      "Free": 254902247424
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA256",
+      "ActualSHA": "53EF2BC7185A6E303FDE1EC1EBA2D5484C850B24A557F14047BD29E6D27D9940",
+      "PID": 7352,
+      "Free": 254961459200
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA1",
+      "ActualSHA": "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D",
+      "PID": 7352,
+      "Free": 255020609536
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R34_D5_AppsOnly_26200.9550_cb4d2d02\\Payload\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA1",
+      "ActualSHA": "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D",
+      "PID": 7352,
+      "Free": 255079825408
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA1",
+      "ActualSHA": "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D",
+      "PID": 7352,
+      "Free": 255139041280
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA1",
+      "ActualSHA": "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D",
+      "PID": 7352,
+      "Free": 255198257152
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA1",
+      "ActualSHA": "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D",
+      "PID": 7352,
+      "Free": 255257473024
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA1",
+      "ActualSHA": "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D",
+      "PID": 7352,
+      "Free": 255316688896
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Apps\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\AppInstaller_x64.msix",
+      "Bytes": 59212375,
+      "Algorithm": "SHA1",
+      "ActualSHA": "FB1D71B4D02A472A6EDEB231E5C245234BFEFD4D",
+      "PID": 7352,
+      "Free": 255375904768
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77",
+      "PID": 7352,
+      "Free": 255433650176
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77",
+      "PID": 7352,
+      "Free": 255491395584
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77",
+      "PID": 7352,
+      "Free": 255549140992
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "Algorithm": "SHA256",
+      "ActualSHA": "19AF59CF4A0479BFD23B359232786BF9124C0D66E39EC300E7D7807FA37F2D54",
+      "PID": 7352,
+      "Free": 255606886400
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77",
+      "PID": 7352,
+      "Free": 255664631808
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77",
+      "PID": 7352,
+      "Free": 255722373120
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77",
+      "PID": 7352,
+      "Free": 255780114432
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77",
+      "PID": 7352,
+      "Free": 255837859840
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Microsoft-Windows-EditionSpecific-Professional-Package.ESD",
+      "Bytes": 57745203,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A2BABB91A6EDDF4A1CA5C51477D7E0FFAD2B9F77",
+      "PID": 7352,
+      "Free": 255895605248
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "Algorithm": "SHA1",
+      "ActualSHA": "424B9AC704521B4780DDDAFC43FE6C0D939B205E",
+      "PID": 7352,
+      "Free": 255952203776
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "Algorithm": "SHA1",
+      "ActualSHA": "424B9AC704521B4780DDDAFC43FE6C0D939B205E",
+      "PID": 7352,
+      "Free": 256008802304
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "Algorithm": "SHA1",
+      "ActualSHA": "424B9AC704521B4780DDDAFC43FE6C0D939B205E",
+      "PID": 7352,
+      "Free": 256065400832
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "Algorithm": "SHA1",
+      "ActualSHA": "424B9AC704521B4780DDDAFC43FE6C0D939B205E",
+      "PID": 7352,
+      "Free": 256121999360
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "Algorithm": "SHA1",
+      "ActualSHA": "424B9AC704521B4780DDDAFC43FE6C0D939B205E",
+      "PID": 7352,
+      "Free": 256178597888
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "Algorithm": "SHA256",
+      "ActualSHA": "B461A1A58792FC8DE9261A58AE91D709A0D326ED03C625570829C8FF9FD49D18",
+      "PID": 7352,
+      "Free": 256235196416
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "Algorithm": "SHA1",
+      "ActualSHA": "424B9AC704521B4780DDDAFC43FE6C0D939B205E",
+      "PID": 7352,
+      "Free": 256291794944
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "Algorithm": "SHA1",
+      "ActualSHA": "424B9AC704521B4780DDDAFC43FE6C0D939B205E",
+      "PID": 7352,
+      "Free": 256348393472
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Microsoft-Windows-Not-Supported-On-LTSB-Package.ESD",
+      "Bytes": 56595052,
+      "Algorithm": "SHA1",
+      "ActualSHA": "424B9AC704521B4780DDDAFC43FE6C0D939B205E",
+      "PID": 7352,
+      "Free": 256404992000
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\temp\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.ESD",
+      "Bytes": 54231744,
+      "Algorithm": "SHA256",
+      "ActualSHA": "80DF569832DAA0ABDF36CDA9738DFB6428F529E2258EFA9716495B8F689D8C40",
+      "PID": 7352,
+      "Free": 256459223040
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\temp\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.ESD",
+      "Bytes": 54231688,
+      "Algorithm": "SHA256",
+      "ActualSHA": "E8FE6C2591B3C6C0403C21870B4331E7B5A36FEBA87505AA366F5E3DB9EFD9B0",
+      "PID": 7352,
+      "Free": 256513458176
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R031_Universal_PREMAX_Master\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9818_6c7bf258_eb8cfc47\\temp\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.ESD",
+      "Bytes": 54231650,
+      "Algorithm": "SHA256",
+      "ActualSHA": "8A3F5074F5F3E2CF55072815A7AA5AA68B70964BDF0CD7E95E413D12E1F61288",
+      "PID": 7352,
+      "Free": 256567693312
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R41_CAB_References_26200.9550_cb4d2d02\\ReferenceESDs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.ESD",
+      "Bytes": 54231628,
+      "Algorithm": "SHA256",
+      "ActualSHA": "1BDA80553E1166F7360F15CF2A9548D702C37695AD8C446A4F6AA4A2726913C7",
+      "PID": 7352,
+      "Free": 256621928448
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R90_CABRefs_ReferenceWim_26200.9711_85096553\\References\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.ESD",
+      "Bytes": 54231608,
+      "Algorithm": "SHA256",
+      "ActualSHA": "A2B122C746196DF42F7BE7803A9AB5CA65E3D3AFBC75E74D84A88ADDDED5A25C",
+      "PID": 7352,
+      "Free": 256676163584
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R045_OP07_BuildRoot_10075_20261120\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10075_969fbd50_cc354156\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870",
+      "PID": 7352,
+      "Free": 256726347776
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_DL_R26_D6_26300.9711_2b22470a\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870",
+      "PID": 7352,
+      "Free": 256776531968
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R052\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_0fce93d5\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_24422d89\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870",
+      "PID": 7352,
+      "Free": 256826716160
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\R042_FULL_ONECMD_9974_20261111\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_9974_aa272a56_bd6402ad\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870",
+      "PID": 7352,
+      "Free": 256876900352
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\temp\\R051_OP03_RealBuild_20261121\\10066\\BlueLite_Work\\OP45_SourceOnly_26300_10066_0344497f_f79a638d\\BlueLite_Work\\BlueLite_Stage_v11_3_26300_10066_0344497f_4da3e8d6\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870",
+      "PID": 7352,
+      "Free": 256927084544
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R85_Native_Converter_26200.9711_85096553\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "Algorithm": "SHA256",
+      "ActualSHA": "C90776531D49B39AAAF3B3BE395CA92EAC6C424C1727558E9134D7E2FE7BB577",
+      "PID": 7352,
+      "Free": 256977268736
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\E2E\\BlueLite_R36_Converter_26200.9550_cb4d2d02\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870",
+      "PID": 7352,
+      "Free": 257027448832
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\08_LegacyCycles\\26300.9818-UUP-v5\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870",
+      "PID": 7352,
+      "Free": 257077633024
+    },
+    {
+      "Action": "DELETED",
+      "Path": "C:\\work\\_UUP\\UUP-history\\09_ProtectedGolden\\26300.9818-UUP-MAX_PRE_26300_v4\\UUPs\\Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-amd64.cab",
+      "Bytes": 50181800,
+      "Algorithm": "SHA1",
+      "ActualSHA": "A5F2DD065B4ADC32DBBD867AC6CF28BD09FE2870",
+      "PID": 7352,
+      "Free": 257127817216
+    },
+    {
+      "Action": "TERMINAL",
+      "Status": "PASS",
+      "PID": 7352,
+      "Deleted": 178,
+      "Held": 0,
+      "DeletedLogicalBytes": 133000864847,
+      "BeforeFree": 124128776192,
+      "AfterFree": 257127817216,
+      "UTC": "2026-12-09T04:32:21.7758865Z"
+    }
+  ]
+}
