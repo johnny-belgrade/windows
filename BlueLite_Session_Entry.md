@@ -1,3 +1,7 @@
+## R055 OP09 — new original .10248 source accepted (2026-12-09)
+
+[Immutable OP09 POST](development/UUP_WORKSPACE/R055/R055_OP09_POST_20261209_10248OriginalSource.md) blob e74fd5958ffb6916d135b5c110b72c17e9e1e30d. Actual Factory/Inspect/D4 98/98 PASS, original declared converter v128m SHA matched and staged semantic hook PASS. Windows renew identity PASS and changed SHA rejected, actual changed URL NOT_RUN; Apps HTTP429 HOLD. No payload or image build. Owner reiterates original provider, dynamic converter version and renewable URL identity contract. Read sole Current for corrected new PRE_MAX version, not old R054 Build; ISO ~5.5GB not WIM.
+
 ## R055 OP08 — corrected ISO objective (2026-12-09)
 
 [Immutable OP08 POST](development/UUP_WORKSPACE/R055/R055_OP08_POST_20261209_ISOTargetCorrection.md) blob f541e70d211b4f8a2ffdcc930fb888ae10f0353e. Owner correction: ~5.5GB COMPLETE ISO, not WIM; erroneous R054 hard WIM gate verified in ZIP, do not use as corrected product. Raw projection 6680434622 B, gap 1180434622 B, illustrative WIM budget 4407851578 B before ISO overhead/dedup; no actual ISO or savings. Prior OP07 facts preserved; OneDrive alone insufficient. Read sole Current for ONE NEXT new source-only corrected version and QA, historical sub5GB reference and transport plan. Master/Handoff/old ZIP/image untouched.
