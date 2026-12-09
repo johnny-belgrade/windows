@@ -1,3 +1,7 @@
+## R055 OP08 — corrected ISO objective (2026-12-09)
+
+[Immutable OP08 POST](development/UUP_WORKSPACE/R055/R055_OP08_POST_20261209_ISOTargetCorrection.md) blob f541e70d211b4f8a2ffdcc930fb888ae10f0353e. Owner correction: ~5.5GB COMPLETE ISO, not WIM; erroneous R054 hard WIM gate verified in ZIP, do not use as corrected product. Raw projection 6680434622 B, gap 1180434622 B, illustrative WIM budget 4407851578 B before ISO overhead/dedup; no actual ISO or savings. Prior OP07 facts preserved; OneDrive alone insufficient. Read sole Current for ONE NEXT new source-only corrected version and QA, historical sub5GB reference and transport plan. Master/Handoff/old ZIP/image untouched.
+
 ## R055 OP07 — compressed contributor audit PASS (2026-12-09)
 
 [Immutable OP07 POST](development/UUP_WORKSPACE/R055/R055_OP07_POST_20261209_CompressedContributorAudit.md) blob c8da16a4baf1f0cdc77cda0e3c420dac6fecaea1. Native and fresh independent QA agree on all 81298 unique stored data hashes, 158800 paths, zero unknown/unmapped, all 14 group totals. OneDrive three installer blobs 198314974 B are priority for exact CBS/CU dependency audit, not deletion authorization. All exploratory union 256751860 B is a path-set bound, not predicted savings. Protected floors remain; WIM unchanged 5588286200 B SIZE_HOLD +88286200 B. No new image/download/VM. Read sole Current for ONE NEXT.
