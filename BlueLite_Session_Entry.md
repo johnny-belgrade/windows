@@ -1,3 +1,7 @@
+## R055 OP10 — new corrected PRE_MAX source candidate PASS (2026-12-09)
+
+[Immutable OP10 POST](development/UUP_WORKSPACE/R055/R055_OP10_POST_20261209_CorrectedUniversalSource.md) blob 2e324ba026c1601a6398a3caa9e1a5479d057025. New OP10_v2 ZIP SHA256 49C20440C461D5218F202780DC6D9DE404950307C1B87F99D423894F46493208, source-only native + independent QA PASS, actual Apps metadata HTTP200 2798, original Windows D4 98/98. Renewal changed URL fixtures PASS, altered SHA rejected, actual expired-link download NOT_RUN. Old hard WIM gate removed; actual nominal ISO size reporting and checks, no build or release certification. Read sole Current for ONE NEXT actual original .10248 PlanBuild using corrected candidate, not R054 or partial first OP10 attempt.
+
 ## R055 OP09 — new original .10248 source accepted (2026-12-09)
 
 [Immutable OP09 POST](development/UUP_WORKSPACE/R055/R055_OP09_POST_20261209_10248OriginalSource.md) blob e74fd5958ffb6916d135b5c110b72c17e9e1e30d. Actual Factory/Inspect/D4 98/98 PASS, original declared converter v128m SHA matched and staged semantic hook PASS. Windows renew identity PASS and changed SHA rejected, actual changed URL NOT_RUN; Apps HTTP429 HOLD. No payload or image build. Owner reiterates original provider, dynamic converter version and renewable URL identity contract. Read sole Current for corrected new PRE_MAX version, not old R054 Build; ISO ~5.5GB not WIM.
