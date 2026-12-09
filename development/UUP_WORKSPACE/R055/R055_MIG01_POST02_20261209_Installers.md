@@ -1,0 +1,9 @@
+# MIG01 supplementary POST — offline reinstall assets PASS
+
+PRE02 6faf575395f5ec08b1ce10bc17ec8eeb1218c2b8. Native PID6060 EXIT0; official publisher release/API digests matched all three files and independent PID4128 repeated hashes/size PASS. Root D:\ChatGPT_FULL_Backup\RestoreKit\Installers:
+- PowerShell-7.7.1-win-x64.zip, portable release, 115465936 B, SHA256 8F4C3878C8DA9A5A599C23294FD585AB3C4269A4EC140CF18B7904CDCA132A48, official PowerShell/PowerShell v7.7.1 release.
+- 7z2606-x64.exe, 1659704 B, SHA256 9B697F65ECC2D9B0152F5EE96D72DDE522A7827690349D9307935DACF40F42EC, official ip7z/7zip 26.06 release.
+- node-v24.22.1-x64.msi, 33333248 B, SHA256 3BDA4BAF1EE709B33CF920DD633106DDB23951E322BFF9C03EC9F64AB8981B01, official nodejs.org SHASUMS256.txt.
+Installer-Manifest.json SHA256 8FC7794B5DA9D831DB29D209FC6904D4F746B8ECA60CA8800F8E9AE7D76459D5; Installer-IndependentQA.json SHA256 D02215BFB5B0B4C414CC18D70570027C113FBE76580AD7A4D9F27F11D12FB0A1; INSTALLERS-README.md SHA256 034CE1D066BB5670B2F8EA48924015F32378082C9547FCE08EB17F06FCD6E753. No installer executed. C/D BitLocker encryption percentage 0, protection off. NTLite exact installed 2025.8.10552.0 executable/reference/config/presets/tools copied; reinstall from vendor version covered by owner license, not a new activation claim. Owner privately saves license.dat/activation code. RDC must be reinstalled and reconnected from official vendor guide. No credentials/tokens exported. 
+Official sources: https://github.com/PowerShell/PowerShell/releases ; https://www.7-zip.org/ ; https://nodejs.org/en/download ; https://ntlite.com/download/ ; https://ntlite.com/community/threads/about-ntlite-activations.2666/ ; https://desktopcommander.app/help/devices/connect-computer ; https://learn.microsoft.com/windows-server/virtualization/hyper-v/get-started/install-hyper-v .
+No Master or Current mutation; full backup QA remains separate.
