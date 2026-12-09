@@ -1,0 +1,1 @@
+Fresh independent QA PID 8420 started against terminal OP20 ISO. Native record d027235aa2b6de9dd7a8bd9f98f9cc14e696de51 verified first. Observe this process and its evidence. No VM or image servicing; do not regenerate ISO.
