@@ -1,0 +1,3 @@
+# R055 OP12 QA01 HOLD — bootstrap README classification
+
+Native PID6920 terminal EXIT17, engine99, original Apps endpoint returned XML_PARSE_ERROR. Independent PID4020 stopped at strict zero-file assertion: diagnostic PID4836 proved UUPs contains only .README 134 B, no UUP payload, no images, no ISOFOLDER or ConvertStart marker, DISM0 and three VMs Off. QA incorrectly counted the bootstrap README as binary payload. No receipt created. Preserve original stage and failed evidence. Fresh QA02 repeat identities/terminal/evidence and classify only exact .README 134 B as bootstrap documentation; any other payload HOLD. No rerun/download/mutation. Prior OP12 PRE d8ce97146e9423a46ae815a3f567b508beef5291.
