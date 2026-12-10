@@ -1,3 +1,7 @@
+## R055 OP22 — legacy BIOS Setup baseline locator, 2026-12-10
+
+[Current](BlueLite_Current_Status.md) governs continuation. [OP22 POST](development/UUP_WORKSPACE/R055/R055_OP22_POST_20261210_BIOSSetup.md) `889d7bd7d2eef51dcbb80e4d3e75f5868681ad46` links the individual entries. Local native and independent evidence: `C:\work\logs\R055_20261121\OP22_20261210`. BIOS and UEFI reference timings available. OP23 begins with verified install-image size contributors.
+
 ## R055 OP21 — UEFI boot evidence locator, 2026-12-09
 
 [Current](BlueLite_Current_Status.md) governs continuation. [OP21 POST](development/UUP_WORKSPACE/R055/R055_OP21_POST_20261209_UEFISetup.md) `c8fa57e5ada73ed8dc3e9cbc8a4d5d2a70c31f50` indexes individual records, the physical UEFI first-Setup boot timing and tested input. Native evidence at `C:\work\logs\R055_20261121\OP21_20261209`. Powered-off VM retained, DVD empty. Prior OP20 media proof remains valid.
