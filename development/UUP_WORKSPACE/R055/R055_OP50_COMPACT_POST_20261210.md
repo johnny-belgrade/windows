@@ -1,0 +1,2 @@
+# OP50 compact implementation POST
+RC3 SHA256 D72D132C9A766F3C688AB9DFFFE8AD200418B9555107D69C509D1E208E710DFC, Git blob 714307762a021df755266cd891b07412bc27c906. Original unchanged packing and UUP modes retained. New --compact-media qualifies each smaller LZX WIM independently and preserves original when candidate is larger. Three changed scripts parsed, 83 outer and 75 inner manifest rows verified, existing output rejected via actual launcher in fresh native PID8996. Next actual .10248 compact ISO.
