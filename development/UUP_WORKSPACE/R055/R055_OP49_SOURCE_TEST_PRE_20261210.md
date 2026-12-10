@@ -1,0 +1,2 @@
+# OP49 SOURCE_TEST PRE
+One compatibility qualification operation: run the actual shipped PlanBuild entry in isolated fresh candidate copies against genuine available 26300.x original source archives. Use authentic frozen D4 when available. Independently verify selected-source receipts, build, UUID, queue count and image runtime, then POST. No conversion, registry edit, image mount or host change.
