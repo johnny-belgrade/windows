@@ -1,0 +1,2 @@
+# OP50 UEFI retry PRE
+Read previous proven RGB565 reference layout. Reuse only uniquely owned OP50 UEFI VM in Off state with DVD empty and zero disks/network. Reattach new ISO, boot, save original Hyper-V frames and clocks, accept four-byte extra metadata. Independently verify by comparison against qualified same-size Setup frames or visual review, confirm Off and DVD clear, then POST.
