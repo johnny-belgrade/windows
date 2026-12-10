@@ -1,0 +1,2 @@
+# OP50 INVENTORY PRE
+Read-only inventory of actual original 26300.x media trees, available packing/verification tools, real RDC roots, RC1 delivery and source receipts. Verify candidate sources, sizes and identities in an independent read. No native build, policy or input changes. Then POST.
