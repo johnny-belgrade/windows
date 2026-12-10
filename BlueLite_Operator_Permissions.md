@@ -4,6 +4,10 @@
 
 **Read together with current Master §0F/§0G/§0J and the *fresh* `main:BlueLite_Current_Status.md`. This document records an owner authorization, NOT an exception to platform safety restrictions or a claimed completed execution.** Immutable authorizing operation: [R045 OP09 PRE](development/UUP_WORKSPACE/R045/R045_OP09_PRE_20261120_ExplicitRegTemporaryAuthorization_RestoreAndLocalCMD.md).
 
+## 2026-12-10 — persistent owner consent: DISM diagnostic log read access
+
+Owner explicitly grants RDC access to the exact diagnostic directory `C:\Windows\Logs\DISM`, effective until expressly revoked. Authorization record: [R055 OP32 AUTH PRE](development/UUP_WORKSPACE/R055/R055_OP32_AUTH_PRE_20261210.md). Operational interpretation is read-only collection of relevant DISM diagnostic logs for BlueLite, with evidence copies under the owned C:\work cycle; no permission inferred to modify/delete native logs or other Windows files, broaden the parent directory, or change live OS/security settings. This supplements the owner-consent side of earlier scope provisions; it is not a claim of actual connector access. At authorization, live RDC allowlist remained C:\work only, original33 command blocks unchanged. Use the separately configured supported access only when independently verified and permitted; otherwise use an ordinary owner-provided copy in C:\work. No evasion of a connector/platform refusal. The owner has already copied DismAppx.log for OP32. Master and Handoff unchanged.
+
 ## 2026-11-20 — express owner approval, persistent for BlueLite successors
 
 The owner explicitly reiterated two separate authorizations:
