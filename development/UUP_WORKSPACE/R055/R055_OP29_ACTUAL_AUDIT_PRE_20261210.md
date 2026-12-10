@@ -1,0 +1,2 @@
+# OP29 ACTUAL AUDIT PRE — actual helper full SHA1 and original queue sets
+MANIFEST POST exact. Execute immutable v4 helper SHA 933D38061B2ADC798E7DE7C6B054F9B00D42396FA22ACED83D158FA98A63BDDA on actual Windows98 full map, Apps2798 original and actual G4 32 active, using exact v2 manifest 34639E75C32DEAC5B25F3320E6E6F2E0A1DD0D0C1929F406F76DAC4FA8221DA4. Windows FullHash rehash all129, Apps Audit validates full metadata and selected active membership; no copy or download. Distinct fresh process QA of receipts and scope before POST. No source/image/VM changes.
