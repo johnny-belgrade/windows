@@ -1,0 +1,2 @@
+# OP30 RESUME01 README QA02 PRE — diagnosed alias correction only
+QA01 HOLD 398a02c8299736c695c720564ccc75f3411f2856 exact. Fresh independent process with unique Get-BLBytesSHA function, no re-append, expected exact existing native receipt SHA and prefix173690B/suffix656B/whole174346B. Verify and write separate new QA receipt, then close. No changes to native PID4388 or RDC.
