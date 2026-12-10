@@ -1,0 +1,2 @@
+# OP32 close QA comparator HOLD — actual RDC baseline intact
+CLOSE PRE5092192b69f2191eef3d9312d02a1ebd85ebf56f. Native README append and independent prefix/suffix/whole QA PASS; config comparator returned false because the assistant inserted nonbaseline groupdel into expected array. Actual returned config count33. Fresh readback confirms exact 33-item baseline with groupadd followed by chsh, C:\work only, default powershell.exe. No configuration change occurred. Correct only expected comparison array, fresh independent get_config, then close. No repeat append.
