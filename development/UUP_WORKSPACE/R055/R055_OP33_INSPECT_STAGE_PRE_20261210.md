@@ -1,0 +1,2 @@
+# OP33 INSPECT STAGE PRE — fresh genuine .10248 source-only QA root
+LAYOUT IMPLEMENT POST61185c4e3f7807fc8bdf17458c7bfc582a2766f6. Create unique C:\work\_UUP\temp\R055_OP33_InspectQA, copy exact 55-file source draft and five source inputs from immutable OP30 staging receipt. SHA-pin package manifests, original vendor archive, all three triad and frozen queue, reject collisions/reparse, independently verify full copy. No image, network download or original modification. NEXT actual source-only offline inspector through the new short sibling layout, only after stage QA.
