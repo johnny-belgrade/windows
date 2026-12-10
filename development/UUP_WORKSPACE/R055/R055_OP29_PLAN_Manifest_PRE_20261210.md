@@ -1,0 +1,2 @@
+# OP29 PLAN Manifest PRE — tampered extracted package must HOLD
+Prior POST 0df5b2d9cb62107792930002cf840aa84e05d474. Candidate 2AB05FD2A3DEF275516BC9745DD55B084A89EBB6315E20CA9407EA8548D76509, harness B20A879C667BB4EEB91F40A98A2A19A4973566F1870E3E103A0A6C7B3B267468. New owned Plan_Manifest root, modify only copied WiFi policy fixture, expect actual public wrapper exit17 package digest mismatch before controller, no source changes. Fresh independent Verify and POST/readback.
