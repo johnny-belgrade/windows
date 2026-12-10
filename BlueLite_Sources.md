@@ -1,3 +1,7 @@
+## R055 OP22 — verified legacy BIOS Setup evidence, 2026-12-10
+
+[OP22 POST](development/UUP_WORKSPACE/R055/R055_OP22_POST_20261210_BIOSSetup.md) `889d7bd7d2eef51dcbb80e4d3e75f5868681ad46`. Original OP20 ISO 6758639616 B SHA256 43EA65218FF28CF7D110FE58BA6BF536CA82CCF00F432FFC5F6AB51DEC66F6F0. Actual Gen1 IDE DVD, fixed 4 GiB/2 vCPU, zero disks/network. Populated Setup GUI by 11.770 s from Start-VM, 10.096 s from worker VM-start event. Mouse click opened locale list. 78 valid frames of 81. IndependentQA.json SHA256 BC18CD5DDA72CAB3046220C273F0C95C6B7C3B2CE6BBF2CA23ACEA417024F16E at `C:\work\logs\R055_20261121\OP22_20261210`. OP21 provides the UEFI comparison. Both are single-run controls.
+
 ## R055 OP21 — Secure Boot and interactive Setup, 2026-12-09
 
 [OP21 POST](development/UUP_WORKSPACE/R055/R055_OP21_POST_20261209_UEFISetup.md) `c8fa57e5ada73ed8dc3e9cbc8a4d5d2a70c31f50`. Actual source-bound Gen2 UEFI baseline on original OP20 ISO, SHA256 43EA65218FF28CF7D110FE58BA6BF536CA82CCF00F432FFC5F6AB51DEC66F6F0. Host events 18500/18601, 133 frames, first populated Setup UI by 9.333 s from Start-VM or 7.460 s from VM-start event. Click visibly opened regional-format list. Keyboard response unconfirmed. Local evidence `C:\work\logs\R055_20261121\OP21_20261209`, IndependentQA.json SHA256 99C082C00428CAFE9F3D72CE67E46CA323F30A239907656BEB1B2E6D49B94D7C. Guest Off, DVD empty.
