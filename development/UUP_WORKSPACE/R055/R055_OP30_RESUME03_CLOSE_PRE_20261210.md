@@ -1,0 +1,2 @@
+# OP30 resume03 CLOSE PRE
+Checkpoint 348db7a665be4a6cf9064a6f7959dbc3d51a80d3; Sources 1f33781c4631a80d16140c8ccd395d060c5d08f3 and Entry 8f733038b1c56d3da957d9aa1ba5f0a6ad4fdde9 verified with original suffix preserved. Local README baseline174875B SHA730981905975F8550814CCDAC71D5A503BC20FBA0E45B028C9180131FB73E660. Guarded append, independent prefix/suffix/whole QA, then close and sole Current CAS from cb49f9843746d6ddb43301733cc99594a9007a2e. Last native PID4388 active, no terminal proof. No relaunch or intervention.
