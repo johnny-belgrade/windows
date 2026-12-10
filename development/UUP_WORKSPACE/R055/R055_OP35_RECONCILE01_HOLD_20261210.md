@@ -1,0 +1,2 @@
+# OP35 RECONCILE01 HOLD
+PRE blob 0a543a2748677e09b0b97a905dabf96922b4b140. RDC process8492 finished with PowerShell ParserError Missing argument in parameter list; nested powershell.exe → pwsh.exe -Command stripped double quotes. No hash or evidence read completed; command was read-only, no writes or security change. Independent tool output shows parser error, no claim of native PASS. Next: new PRE for direct supported pwsh.exe shell invocation avoiding nested quoting, and fresh independent readback.
