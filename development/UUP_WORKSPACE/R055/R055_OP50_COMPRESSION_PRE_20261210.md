@@ -1,0 +1,2 @@
+# OP50 compression PRE
+Lossless offline WIM compression experiment on a new private copy of the OP19 boot.wim only, using original wimlib, LZX 32 KiB blocks, recompress level 100, up to six threads. Record sizes/digests and elapsed time. Independent QA checks resource integrity, original untouched, complete metadata and file stream inventories of both boot indices, and boot index. Retain change only if smaller with equivalent data. No image servicing or original mutation.
