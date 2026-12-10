@@ -1,0 +1,2 @@
+# OP33 INSPECT STAGE02 PRE
+FIX02 POST e6cce6baa8572d970d9db3c9dc23ea3794275a71. New source-only root C:\work\_UUP\temp\R055_OP33_InspectQA_v2; exact 55-file corrected v2 package plus five original OP30 input files verified against Stage.json. No existing directory overwrite, payload download or image operation. Independent fresh SHA/size/layout QA before actual source-only invocation.
