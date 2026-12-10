@@ -1,0 +1,2 @@
+# OP29 PLAN ForeignQueue PRE — actual public PlanBuild
+Prior POST dce9e12f958ac58a422794643b5d55ef49abc018. Harness B20A879C667BB4EEB91F40A98A2A19A4973566F1870E3E103A0A6C7B3B267468; candidate 2AB05FD2A3DEF275516BC9745DD55B084A89EBB6315E20CA9407EA8548D76509. New Plan_ForeignQueue owned root; genuine .9911 original with owned copy of foreign .10066 queue. Actual PRE_MAX.cmd --plan-build expected exit17, source-only; no binary/network/image. Independent fresh Verify and POST before next.
