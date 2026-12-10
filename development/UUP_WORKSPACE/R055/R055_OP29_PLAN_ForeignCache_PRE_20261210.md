@@ -1,0 +1,2 @@
+# OP29 PLAN ForeignCache PRE — actual negative public PlanBuild
+Prior POST c70777414eecbce05fd9ade55acba2d9705131b0. Harness B20A879C667BB4EEB91F40A98A2A19A4973566F1870E3E103A0A6C7B3B267468; candidate 2AB05FD2A3DEF275516BC9745DD55B084A89EBB6315E20CA9407EA8548D76509. New Plan_ForeignCache owned root; genuine .9911 original with actual .10248 cache manifest, wrong vendor identity must reject. Actual PRE_MAX.cmd --plan-build expected exit17 before any cache child or image/download. Exact original/queue/candidate preserved. Independent fresh Verify and POST before next.
