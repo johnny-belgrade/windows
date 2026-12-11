@@ -1,0 +1,2 @@
+# OP50 deliver POST
+Immutable RC3 ZIP BlueLite_PRE_MAX_26300x_R055_OP50_RC3.zip at Git commit 81817a3c2b5e78ca18f11e72b3dc2c29e2cdc50f. New native handoff folder C:\work\_UUP\R055_PREMAX_26300x_OP50_RC3 contains the verified archive. Git blob 714307762a021df755266cd891b07412bc27c906, SHA256 D72D132C9A766F3C688AB9DFFFE8AD200418B9555107D69C509D1E208E710DFC, 224909 B. Independent native read, scratch SHA/ZIP integrity and independently fetched main bytes all agree. Next: recover exact .10066 serviced media from retained operator evidence and qualify same ZIP.
