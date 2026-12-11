@@ -1,0 +1,2 @@
+# OP50 SOURCES POST
+PRE dc5e6a12ae35183404edf7e9b4911fdc4af1368d, BlueLite_Sources.md 0ddfc5bb20537b83f67a8dd020a70382406f6749 to 561046bcccc93c0a71e041dafdbde35e56a7c685, commit 6373180a545866a4e0906981f11b5671665118b9. Independent main readback matched all UTF-8 text including complete original suffix.
