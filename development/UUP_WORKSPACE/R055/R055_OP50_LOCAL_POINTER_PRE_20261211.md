@@ -1,0 +1,2 @@
+# OP50 local pointer PRE
+Append an OP50 entry to C:\work\_UUP\00_README.md under exclusive file access. Persist prefix hash/length, added hash and final SHA to a new OP50 receipt. Fresh native QA reopens bytes and checks prefix, appendix, guidance, and immutable archive SHA. POST.
