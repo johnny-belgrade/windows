@@ -1,0 +1,2 @@
+# OP50 local pointer POST
+README append succeeded on first write. Receipt creation initially hit the PowerShell H/Get-History alias after that append. Recovered without appending twice by verifying the exact established OP48 200822-byte prefix SHA, unique OP50 suffix and both ISO sizes, then wrote PointerReceipt.json. Fresh process verified all three hashes and archive digest. QA=2612 BYTES=201705 SHA=E1588C034C51C8A9F61C3FF2E2504D764C613782F51AB7FFC377DE7D1D182DC7.
