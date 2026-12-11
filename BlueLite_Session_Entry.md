@@ -1,3 +1,7 @@
+## R055 OP51 · 2026-12-11
+
+Start at [Current](BlueLite_Current_Status.md). [RC4 ZIP](development/UUP_WORKSPACE/R055/BlueLite_PRE_MAX_26300x_R055_OP51_RC4.zip) produced 5,170,477,056-byte (.10066) and 5,226,952,704-byte (.10248) dual-boot media with verified install.esd and no installed WinRE. All four BIOS/Secure Boot tests reached Windows Setup. The 5.5 GB target is met on both. Fresh raw UUP --build qualification, installed first desktop and footprint are open. [Native evidence](development/UUP_WORKSPACE/R055/R055_OP51_NativeEvidence_20261211.json). Earlier entries are historical.
+
 ## R055 OP50 · 2026-12-11
 
 Start at [Current](BlueLite_Current_Status.md) and [OP50 evidence](development/UUP_WORKSPACE/R055/). The [RC3 ZIP](development/UUP_WORKSPACE/R055/BlueLite_PRE_MAX_26300x_R055_OP50_RC3.zip) produced physical compact .10066 and .10248 media; both passed UEFI Secure Boot and BIOS Setup. Ordinary raw UUP-to-ISO and installed first boot remain open. Older entries below are historical.
