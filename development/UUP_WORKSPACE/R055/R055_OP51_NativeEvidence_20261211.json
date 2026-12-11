@@ -1,0 +1,309 @@
+{
+  "Operation": "R055 OP51",
+  "Archive": "BlueLite_PRE_MAX_26300x_R055_OP51_RC4.zip",
+  "ArchiveSHA": "34602A063C9714F25D4ECB4BBA906E18447AC090D6282AF4E5EF741F24FC75F8",
+  "NativeRoot": "C:\\work\\_UUP\\temp\\R055_OP51",
+  "Records": [
+    {
+      "File": "Export.json",
+      "SHA256": "2A4B6FD22B882D5714D56ADE6EF97960CC4EDDE85B403E254EE3EBF2370210B2",
+      "Receipt": {
+        "PID": 1684,
+        "Source": "C:\\work\\_UUP\\temp\\R055_OP19\\BlueLite_Work\\Stage\\ISOFOLDER\\sources\\install.wim",
+        "OriginalBytes": 5671919383,
+        "TransportBytes": 4140230824,
+        "TransportSHA": "A79FD1615668B6F7303BB1B422C1FABB318CD08DDA44A14BAA583570BE4FE74A",
+        "Seconds": 1295.5922699
+      }
+    },
+    {
+      "File": "ExportQA.json",
+      "SHA256": "6D9CCC10C445936DAF1E66A5C59210BC6560B2971DED6E51FD2BC14ABBBFCA19",
+      "Receipt": {
+        "SourceSHA": "A29F7D381857F3586AF83D1D4D5261A6FE1A742635687DBF705AD9EFBD0D7D90",
+        "ESDSHA": "A79FD1615668B6F7303BB1B422C1FABB318CD08DDA44A14BAA583570BE4FE74A",
+        "Paths": 158319,
+        "TreeSHA": "12300F60C50288C9DB3DD620A54C87B95C74A425FCCA88BE2790263880FDBDB1",
+        "WinRE": "ABSENT",
+        "VerifyExit": 0,
+        "PID": 6676
+      }
+    },
+    {
+      "File": "Transport10248\\Receipt.json",
+      "SHA256": "BE2C593A44DBAD278230BE77DCB7A094DA6EB0520F76974CAF7F0BA4A28ACDA7",
+      "Receipt": {
+        "Schema": "BlueLite.OP51.Transport.v1",
+        "Utc": "2026-12-11T21:41:13.7189044+01:00",
+        "Version": "26300.10248",
+        "Edition": "Professional",
+        "Architecture": "x64",
+        "Language": "en-US",
+        "MediaRoot": "C:\\work\\_UUP\\temp\\R055_OP19\\BlueLite_Work\\Stage\\ISOFOLDER",
+        "Compression": [
+          {
+            "Image": "Install",
+            "Codec": "LZMS",
+            "OriginalBytes": 5671919383,
+            "SelectedBytes": 4140230824,
+            "SourceSHA": "A29F7D381857F3586AF83D1D4D5261A6FE1A742635687DBF705AD9EFBD0D7D90",
+            "SelectedSHA": "A79FD1615668B6F7303BB1B422C1FABB318CD08DDA44A14BAA583570BE4FE74A",
+            "IndexedContent": [
+              {
+                "Index": 1,
+                "Paths": 158319,
+                "SHA256": "12300F60C50288C9DB3DD620A54C87B95C74A425FCCA88BE2790263880FDBDB1"
+              }
+            ],
+            "Seconds": 165.6913475
+          }
+        ],
+        "ISO": "BlueLite_PRE_MAX_26300.10248_Pro_x64_en-US_Transport.iso",
+        "ISOBytes": 5226952704,
+        "ISOSHA256": "AC49C35D9AA65A0CC4887D2FFB10FC964B81372E5B444F472CCEEEB00C75FD2B",
+        "InputFiles": 968,
+        "VerifiedFilesBySize": 968,
+        "PhysicalMemberSHA256": {
+          "sources\\install.esd": "A79FD1615668B6F7303BB1B422C1FABB318CD08DDA44A14BAA583570BE4FE74A",
+          "sources\\boot.wim": "3204E3E5E3A4E6CF055B9764335B944BA3888F1DEB05D2D0B7FE5AE5E124E9DC",
+          "boot\\etfsboot.com": "F425E135AAC26B55E2BAC655E62E2CE0B16255226C583D9AB43B2E93E8A6D932",
+          "efi\\Microsoft\\boot\\efisys.bin": "52F407452257E3B9CE5F1FFB55C5C9AD8272532E014C22B7563E9B4A80BAC7B0",
+          "efi\\boot\\bootx64.efi": "3F8A4CBBC97B89836DF92C4895236BE1FAC4A127665420D90509E897A7298511",
+          "bootmgr": "6374F092F1F09FA175A7A2EF03ACCC53144638C3378F02661E0D6FCECDFC5C88",
+          "bootmgr.efi": "FC14833158F83BCE793A9692E9AD401C25759B286F9838A261797533CC1D90B4",
+          "setup.exe": "72A0BCAC2D4DE630AD094BFC312BD4431AA5C286C683DE7E0650C1675E5FC7C5"
+        },
+        "BootCatalog": {
+          "BiosLBA": 524,
+          "EfiLBA": 526,
+          "Bytes": 5226952704
+        },
+        "InstalledWinRE": "ABSENT",
+        "BootIndices": 2,
+        "BootIndex": 2,
+        "GuestBoot": "NOT_RUN",
+        "UupServicing": "PREVIOUSLY_SERVICED_INPUT"
+      }
+    },
+    {
+      "File": "Transport10248\\IndependentQA.json",
+      "SHA256": "F981CD40AF3DACC30DC5D1945CF1B62E32ECE64E3442DB74E3D7A549011BB286",
+      "Receipt": {
+        "PID": 8804,
+        "Bytes": 5226952704,
+        "SHA": "AC49C35D9AA65A0CC4887D2FFB10FC964B81372E5B444F472CCEEEB00C75FD2B",
+        "WinRE": "ABSENT",
+        "Edition": "Professional",
+        "PhysicalFiles": 968,
+        "MatchedUnchanged": 967,
+        "ESD": "A79FD1615668B6F7303BB1B422C1FABB318CD08DDA44A14BAA583570BE4FE74A",
+        "BootSHA": "3204E3E5E3A4E6CF055B9764335B944BA3888F1DEB05D2D0B7FE5AE5E124E9DC",
+        "Headroom": 273047296,
+        "Catalog": {
+          "BiosLBA": 524,
+          "EfiLBA": 526,
+          "Bytes": 5226952704
+        },
+        "Index": [
+          {
+            "Index": 1,
+            "Paths": 158319,
+            "SHA256": "12300F60C50288C9DB3DD620A54C87B95C74A425FCCA88BE2790263880FDBDB1"
+          }
+        ]
+      }
+    },
+    {
+      "File": "Transport10066\\Receipt.json",
+      "SHA256": "61873FF23C8A0DC9FE4FA23E23008310A57A5B3EDC0C8A7A5170374E33D6416A",
+      "Receipt": {
+        "Schema": "BlueLite.OP51.Transport.v1",
+        "Utc": "2026-12-11T22:14:44.5404016+01:00",
+        "Version": "26300.10066",
+        "Edition": "Professional",
+        "Architecture": "x64",
+        "Language": "en-US",
+        "MediaRoot": "C:\\work\\_UUP\\temp\\R055_OP51\\Source10066",
+        "Compression": [
+          {
+            "Image": "Install",
+            "Codec": "LZMS",
+            "OriginalBytes": 5588286200,
+            "SelectedBytes": 4105682588,
+            "SourceSHA": "4BB7038FBC5365A6775CD1023A4694F7EE5D55A48F8EECFC3EF28439C8B0052D",
+            "SelectedSHA": "AEB5745A5BD305D74DA18AAFF2AA93E9943314E71483B85C22636C9C7595F697",
+            "IndexedContent": [
+              {
+                "Index": 1,
+                "Paths": 158800,
+                "SHA256": "6672CE36B1EAE0DD734DD1ACBB342EE8BDCF26BE9464EEE821CE42C9B5DA8F00"
+              }
+            ],
+            "Seconds": 1750.8001574
+          }
+        ],
+        "ISO": "BlueLite_PRE_MAX_26300.10066_Pro_x64_en-US_Transport.iso",
+        "ISOBytes": 5170477056,
+        "ISOSHA256": "AB1EDC351784CFA0C5D9D961FC757A6BEE79ECDEE1C4EB9DD9B6CC203D9579F7",
+        "InputFiles": 968,
+        "VerifiedFilesBySize": 968,
+        "PhysicalMemberSHA256": {
+          "sources\\install.esd": "AEB5745A5BD305D74DA18AAFF2AA93E9943314E71483B85C22636C9C7595F697",
+          "sources\\boot.wim": "EC8DA6483F49FEB5EC35D99907165AF0E7BC1BA8E1DA1A03C4C1D23D46553271",
+          "boot\\etfsboot.com": "F425E135AAC26B55E2BAC655E62E2CE0B16255226C583D9AB43B2E93E8A6D932",
+          "efi\\Microsoft\\boot\\efisys.bin": "52F407452257E3B9CE5F1FFB55C5C9AD8272532E014C22B7563E9B4A80BAC7B0",
+          "efi\\boot\\bootx64.efi": "3F8A4CBBC97B89836DF92C4895236BE1FAC4A127665420D90509E897A7298511",
+          "bootmgr": "6374F092F1F09FA175A7A2EF03ACCC53144638C3378F02661E0D6FCECDFC5C88",
+          "bootmgr.efi": "FC14833158F83BCE793A9692E9AD401C25759B286F9838A261797533CC1D90B4",
+          "setup.exe": "72A0BCAC2D4DE630AD094BFC312BD4431AA5C286C683DE7E0650C1675E5FC7C5"
+        },
+        "BootCatalog": {
+          "BiosLBA": 524,
+          "EfiLBA": 526,
+          "Bytes": 5170477056
+        },
+        "InstalledWinRE": "ABSENT",
+        "BootIndices": 2,
+        "BootIndex": 2,
+        "GuestBoot": "NOT_RUN",
+        "UupServicing": "PREVIOUSLY_SERVICED_INPUT"
+      }
+    },
+    {
+      "File": "Transport10066\\IndependentQA.json",
+      "SHA256": "ABCFB00130682DB4A6A868D8DC04A0F9C528313DDDC636B1C9030121CE49F462",
+      "Receipt": {
+        "PID": 2956,
+        "Bytes": 5170477056,
+        "SHA": "AB1EDC351784CFA0C5D9D961FC757A6BEE79ECDEE1C4EB9DD9B6CC203D9579F7",
+        "WinRE": "ABSENT",
+        "Edition": "Professional",
+        "PhysicalFiles": 968,
+        "MatchedUnchanged": 967,
+        "ESD": "AEB5745A5BD305D74DA18AAFF2AA93E9943314E71483B85C22636C9C7595F697",
+        "BootSHA": "EC8DA6483F49FEB5EC35D99907165AF0E7BC1BA8E1DA1A03C4C1D23D46553271",
+        "Headroom": 329522944,
+        "Catalog": {
+          "BiosLBA": 524,
+          "EfiLBA": 526,
+          "Bytes": 5170477056
+        },
+        "Index": [
+          {
+            "Index": 1,
+            "Paths": 158800,
+            "SHA256": "6672CE36B1EAE0DD734DD1ACBB342EE8BDCF26BE9464EEE821CE42C9B5DA8F00"
+          }
+        ]
+      }
+    },
+    {
+      "File": "Boot10248-UEFI\\Capture.json",
+      "SHA256": "0F73D69018BDCEA37DC64B24CB25A96D542B795A30F80A513B58E66104287838",
+      "Receipt": {
+        "VM": "BlueLite-R055-OP50-UEFI",
+        "Id": "5539693b-f8c0-45c5-bf88-5673cd64714d",
+        "ISO": "C:\\work\\_UUP\\temp\\R055_OP51\\Transport10248\\BlueLite_PRE_MAX_26300.10248_Pro_x64_en-US_Transport.iso",
+        "ISOHash": "AC49C35D9AA65A0CC4887D2FFB10FC964B81372E5B444F472CCEEEB00C75FD2B",
+        "Frames": [
+          {
+            "Ms": 12133,
+            "Frame": "C:\\work\\_UUP\\temp\\R055_OP51\\Boot10248-UEFI\\frame-12.rgb565",
+            "SHA": "8437E3B84444E143A6D02C777CB0B933EFC86AA5F445258CEAF45AB3592B48F3"
+          },
+          {
+            "Ms": 22112,
+            "Frame": "C:\\work\\_UUP\\temp\\R055_OP51\\Boot10248-UEFI\\frame-22.rgb565",
+            "SHA": "8437E3B84444E143A6D02C777CB0B933EFC86AA5F445258CEAF45AB3592B48F3"
+          },
+          {
+            "Ms": 35051,
+            "Frame": "C:\\work\\_UUP\\temp\\R055_OP51\\Boot10248-UEFI\\frame-35.rgb565",
+            "SHA": "8437E3B84444E143A6D02C777CB0B933EFC86AA5F445258CEAF45AB3592B48F3"
+          }
+        ]
+      }
+    },
+    {
+      "File": "Boot10248-BIOS\\Capture.json",
+      "SHA256": "B3B66A36BC9EE0F6D5F2759BBB3E2C8E85E7E4251A5EEF25A07E7CEDF8419619",
+      "Receipt": {
+        "VM": "BlueLite-R055-OP50-BIOS",
+        "Id": "bf12414b-c347-402a-8501-615072175192",
+        "ISO": "C:\\work\\_UUP\\temp\\R055_OP51\\Transport10248\\BlueLite_PRE_MAX_26300.10248_Pro_x64_en-US_Transport.iso",
+        "ISOHash": "AC49C35D9AA65A0CC4887D2FFB10FC964B81372E5B444F472CCEEEB00C75FD2B",
+        "Frames": [
+          {
+            "Ms": 12119,
+            "Frame": "C:\\work\\_UUP\\temp\\R055_OP51\\Boot10248-BIOS\\frame-12.rgb565",
+            "SHA": "8437E3B84444E143A6D02C777CB0B933EFC86AA5F445258CEAF45AB3592B48F3"
+          },
+          {
+            "Ms": 22115,
+            "Frame": "C:\\work\\_UUP\\temp\\R055_OP51\\Boot10248-BIOS\\frame-22.rgb565",
+            "SHA": "8437E3B84444E143A6D02C777CB0B933EFC86AA5F445258CEAF45AB3592B48F3"
+          },
+          {
+            "Ms": 35051,
+            "Frame": "C:\\work\\_UUP\\temp\\R055_OP51\\Boot10248-BIOS\\frame-35.rgb565",
+            "SHA": "8437E3B84444E143A6D02C777CB0B933EFC86AA5F445258CEAF45AB3592B48F3"
+          }
+        ]
+      }
+    },
+    {
+      "File": "Boot10066-UEFI\\Capture.json",
+      "SHA256": "FB041CE7CC3043517F7703BE6D88C9BA9DC6ECC0AF0D1CBE1725538F6A446229",
+      "Receipt": {
+        "VM": "BlueLite-R055-OP50-UEFI",
+        "Id": "5539693b-f8c0-45c5-bf88-5673cd64714d",
+        "ISO": "C:\\work\\_UUP\\temp\\R055_OP51\\Transport10066\\BlueLite_PRE_MAX_26300.10066_Pro_x64_en-US_Transport.iso",
+        "ISOHash": "AB1EDC351784CFA0C5D9D961FC757A6BEE79ECDEE1C4EB9DD9B6CC203D9579F7",
+        "Frames": [
+          {
+            "Ms": 12112,
+            "Frame": "C:\\work\\_UUP\\temp\\R055_OP51\\Boot10066-UEFI\\frame-12.rgb565",
+            "SHA": "8437E3B84444E143A6D02C777CB0B933EFC86AA5F445258CEAF45AB3592B48F3"
+          },
+          {
+            "Ms": 22096,
+            "Frame": "C:\\work\\_UUP\\temp\\R055_OP51\\Boot10066-UEFI\\frame-22.rgb565",
+            "SHA": "8437E3B84444E143A6D02C777CB0B933EFC86AA5F445258CEAF45AB3592B48F3"
+          },
+          {
+            "Ms": 35050,
+            "Frame": "C:\\work\\_UUP\\temp\\R055_OP51\\Boot10066-UEFI\\frame-35.rgb565",
+            "SHA": "8437E3B84444E143A6D02C777CB0B933EFC86AA5F445258CEAF45AB3592B48F3"
+          }
+        ]
+      }
+    },
+    {
+      "File": "Boot10066-BIOS\\Capture.json",
+      "SHA256": "FB725EBB58200DF71ADAA9088ED6A78F321228E84A38C99259AED131AE719726",
+      "Receipt": {
+        "VM": "BlueLite-R055-OP50-BIOS",
+        "Id": "bf12414b-c347-402a-8501-615072175192",
+        "ISO": "C:\\work\\_UUP\\temp\\R055_OP51\\Transport10066\\BlueLite_PRE_MAX_26300.10066_Pro_x64_en-US_Transport.iso",
+        "ISOHash": "AB1EDC351784CFA0C5D9D961FC757A6BEE79ECDEE1C4EB9DD9B6CC203D9579F7",
+        "Frames": [
+          {
+            "Ms": 12130,
+            "Frame": "C:\\work\\_UUP\\temp\\R055_OP51\\Boot10066-BIOS\\frame-12.rgb565",
+            "SHA": "8437E3B84444E143A6D02C777CB0B933EFC86AA5F445258CEAF45AB3592B48F3"
+          },
+          {
+            "Ms": 22130,
+            "Frame": "C:\\work\\_UUP\\temp\\R055_OP51\\Boot10066-BIOS\\frame-22.rgb565",
+            "SHA": "8437E3B84444E143A6D02C777CB0B933EFC86AA5F445258CEAF45AB3592B48F3"
+          },
+          {
+            "Ms": 35064,
+            "Frame": "C:\\work\\_UUP\\temp\\R055_OP51\\Boot10066-BIOS\\frame-35.rgb565",
+            "SHA": "8437E3B84444E143A6D02C777CB0B933EFC86AA5F445258CEAF45AB3592B48F3"
+          }
+        ]
+      }
+    }
+  ]
+}
