@@ -1,0 +1,3 @@
+# R055 OP51 RELEASE POST
+
+PASS. BlueLite_PRE_MAX_26300x_R055_OP51_RC4.zip published at Git commit 6dfdad94d9fca7a03dd40ba35b28da9a6633f602, blob a13c7b92a579fe7a2ca0e573ff5472afee2afa2a. Downloaded exact bytes and independently confirmed sole native ZIP at C:\work\_UUP\R055_PREMAX_26300x_OP51_RC4; 226289 bytes, SHA256 34602A063C9714F25D4ECB4BBA906E18447AC090D6282AF4E5EF741F24FC75F8.
