@@ -1,0 +1,2 @@
+# OP50 evidence PRE
+Freeze local C:\work\logs\R055_20261121\OP50_20261211 from this immutable Git revision. Copy every OP50 individual PRE/POST existing at that revision plus both compact receipts, straight reference receipts, four final VM capture receipts and local README receipt. Verify each Git blob identity and native copy by independent SHA readback. Write index and terminal POST.
