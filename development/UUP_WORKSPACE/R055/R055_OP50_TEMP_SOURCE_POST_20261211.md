@@ -1,0 +1,2 @@
+# OP50 duplicate retirement POST
+All 968 duplicate test input files were revalidated before exclusive retirement of Source10066. Post-check independently rehashed original installed/Setup WIM and CAB keepers, verified four physical output paths and sizes from their persisted receipts. Source10066 is no longer a live input; reconstruct it from OP08 + MAINT01 and SOURCE10066_PRE/POST if needed. QA PID=5256.
