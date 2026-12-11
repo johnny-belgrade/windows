@@ -1,0 +1,2 @@
+# OP50 duplicate retirement PRE
+Retire only the owned reconstructed Source10066 test input after matching all 968 files against retained historical keepers again. Preserve the reusable package, original sources and both measured physical ISO pairs. Fresh independent QA verifies source copy absent, both final ISOs/receipts and original WIM and CAB keepers retained; POST.
