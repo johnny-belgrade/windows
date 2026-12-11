@@ -1,0 +1,2 @@
+# OP51 preflight PRE
+Verify live source, exact RC3, actual ordinary PS5 policy, independent build lane availability, existing owner-local build receipts, capacity, VM inventory, compact ISO and disposable workspace. No live servicing, security changes or existing VM mutation. Engineering objective stays 5500000000 bytes, with owner's conditional 7–8% allowance. Gate next work based on actual results; verify in separate process then POST.
