@@ -1,3 +1,19 @@
+## R055 OP52 · 2026-12-12
+
+The released package is [PRE_MAX RC4](https://github.com/johnny-belgrade/windows/raw/6dfdad94d9fca7a03dd40ba35b28da9a6633f602/development/UUP_WORKSPACE/R055/BlueLite_PRE_MAX_26300x_R055_OP51_RC4.zip), SHA256 `34602A063C9714F25D4ECB4BBA906E18447AC090D6282AF4E5EF741F24FC75F8`. OP51 qualified final media on 26300.10066 and 26300.10248. OP52 prepared the next full .10248 run.
+
+The verified owner-local source directory is `C:\work\_UUP\B52`. It contains the exact release and original UUPdump ZIP SHA256 `D1DD29C8DF7DE82D6B5C2B94249E72ED32D8A222C77434212D414E1F4C99A46C`. Cache planning requires this hierarchy because the cache helper confines its files and logs to `C:\work\_UUP\`. The first plan in `C:\work\BL52` returned exit 17 and remains diagnostic evidence. The corrected public plan exited 0, native run `R045_OP46_PlanBuild_20261212T0250047698350Z_91e8d094`; independent plan digest `40C1F29279FAF134DC0A9D95B2C821695AB4DEFDB0CC68CC11D4AA2039E8752E`. Verified Windows queue 98, original Apps catalog 2798, available cache 129/129. All 9,066,284,266 payload bytes and both converter tools were independently checked. [Payload verification](development/UUP_WORKSPACE/R055/R055_OP52_PAYLOAD_POST_20261212.md).
+
+**ONE NEXT** — on an ordinary owner-local build environment permitting the required native servicing, run the following in an elevated local CMD with the verified inputs available at the given paths:
+
+```bat
+C:\work\_UUP\B52\PRE_MAX.cmd --build C:\work\_UUP\B52\SourceCache.json C:\work\_UUP\B52\OfficialApps.aria2
+```
+
+The connected host reports effective Windows PowerShell 5.1 policy `Restricted`. No fresh full build receipt was found. Verify the *new* Build-mode report under `B52\BlueLite_Logs` before following its Stage to the final transport packer. The PlanBuild stage is ineligible for that step.
+
+For the existing RC4 media install test, Hyper-V guest `BlueLite-R055-OP52-RC4`, ID `b6eeab8f-a0ea-4597-8c4f-d226bc02ccaa`, is Saved at the Microsoft license screen. New 72 GiB dynamic disk, 4 GiB RAM, two vCPUs, Secure Boot, TPM and no NIC. Terms acceptance is pending the owner's decision. First installed desktop time and installed footprint remain unmeasured. [VM checkpoint](development/UUP_WORKSPACE/R055/R055_OP52_SAVE_VM_POST_20261212.md). Native evidence: `C:\work\logs\R055_20261121\OP52_20261212`.
+
 ## BlueLite v1.0 — R055 OP51 · 2026-12-11
 
 [BlueLite_PRE_MAX_26300x_R055_OP51_RC4.zip](https://github.com/johnny-belgrade/windows/raw/6dfdad94d9fca7a03dd40ba35b28da9a6633f602/development/UUP_WORKSPACE/R055/BlueLite_PRE_MAX_26300x_R055_OP51_RC4.zip) · 226289 bytes · SHA256 `34602A063C9714F25D4ECB4BBA906E18447AC090D6282AF4E5EF741F24FC75F8`. Native handoff `C:\work\_UUP\R055_PREMAX_26300x_OP51_RC4`.
