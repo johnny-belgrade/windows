@@ -1,0 +1,3 @@
+# R055 OP53 RC3B INTERACTIVE POST
+
+PASS. Accepted the displayed license for authorized RC3 test. Custom shows one unallocated 72 GiB drive. Independent Hyper-V path RC3B\Blank.vhdx. ReadyAgain SHA256 3E2490E11D1E7E35FAB53CB84BA380C0664F414CFB9F4BEDD4F2BB535A6CC565. Progress strip varies, upper 550400 RGB bytes SHA256 B15619A225CB69DA056838F36BAF92AB934F2DF53737574B0B78BA795EC92D3E identical to RC4B.
