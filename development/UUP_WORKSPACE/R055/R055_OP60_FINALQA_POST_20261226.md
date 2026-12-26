@@ -1,0 +1,7 @@
+# R055 OP60 FINALQA POST
+
+2026-12-26T19:27:42.792Z
+
+PRE commit 7c3eb63333be45921c4a5e590b91b8e93692f81e blob 3154bcbf80a5ad86ef476b849f63daab64876ad2 independently verified.
+
+PASS public --transport-media 1905.3875227 s and --verify-media 11.8781727 s exit 0. Final64 ISO 5191116800 B SHA256 EFC8AC8D59FAD395FA22F22E65B1BA9124E271EB6FE665E656449769C605657B. ESD 4104225156 B from B604 install.wim, 157703 indexed paths, 968 files by size, eight member hashes with boot.wim matching B604. Catalog 524/526 and no mount. Independent FinalVerifyQA E4D7AC29EBDE59B904FB4CA22C49F2BDE101CAD07DA5197D091EFECB3D48FA23. Next BIOS and UEFI.
