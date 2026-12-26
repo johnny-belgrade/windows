@@ -1,3 +1,7 @@
+## R055 OP60 | 2026-12-26
+
+Read [Current](BlueLite_Current_Status.md) for the only live status and [Sources](BlueLite_Sources.md) for provenance. The new launcher is `PRE_MAX.cmd` from [RC6.3](https://github.com/johnny-belgrade/windows/raw/1a90999a119d62a857c4f6c4e70e689a632b08af/development/UUP_WORKSPACE/R055/BlueLite_PRE_MAX_26300x_R055_OP60_RC6_3.zip) in `C:\work\_UUP\R055_PREMAX_26300x_OP60_RC6_3`, PowerShell 7 x64 at `C:\Program Files\PowerShell\7\pwsh.exe`. Inspect `C:\work\logs\R055_20261121\OP60_20261226` and `C:\work\_UUP\temp\R055_OP60` for the manually recovered B592 evidence. Do not reuse B571, B592 or any PlanBuild stage. Preserve prior ZIPs and original sources.
+
 ## R055 OP57 | 2026-12-25
 
 Read [Current](BlueLite_Current_Status.md) and [Sources](BlueLite_Sources.md). RC6.1 uses `C:\work\_UUP\B571` and `C:\Program Files\PowerShell\7\pwsh.exe` 7.7.1. The OP55 B54 helper and B57 RC6 draft are historical. Preserve B52 and OP14. [Plan verified](development/UUP_WORKSPACE/R055/R055_OP57_PROOF61_POST_20261225.md) · [DownloadOnly PASS](development/UUP_WORKSPACE/R055/R055_OP57_OPDL61_POST_20261225.md) · [source readiness only](development/UUP_WORKSPACE/R055/R055_OP57_READY61_POST_20261225.md). Reconcile later native B571 reports, evidence ZIPs and any operator activity before the single owner-local Build. Never resume a plan or test stage for transport. No RDC servicing.
