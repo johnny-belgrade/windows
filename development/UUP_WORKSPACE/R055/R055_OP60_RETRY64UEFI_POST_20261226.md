@@ -1,0 +1,7 @@
+# R055 OP60 RETRY64UEFI POST
+
+2026-12-26T19:31:12.141Z
+
+PRE commit 39a430d0e7d43b118a57a2f4cd9b395c6efe4eb7 blob 81380eeaa687fd8985fe1b11d0143f8e9e9fc1b9 independently verified.
+
+PASS first matching sampled Windows Setup language screen at 11031 ms from Start-VM. 640x480 frame SHA256 8437E3B84444E143A6D02C777CB0B933EFC86AA5F445258CEAF45AB3592B48F3. Off and detached, QA AEA03F0A2174162BB22120DF55867CEC6DE4AE6F209AE389CD521135D89A3CE2. No installed OS timing. Next retire obsolete OP60 transport.
