@@ -8,6 +8,8 @@ Journal `C:\work\logs\R055_20261121\OP60_20261226`. Temp `C:\work\_UUP\temp\R055
 
 [Recovered WIM ISO](development/UUP_WORKSPACE/R055/R055_OP60_WIMISO_POST_20261226.md) 6685405184 B. Verified Setup on [UEFI](development/UUP_WORKSPACE/R055/R055_OP60_KEYWIMUEFI_POST_20261226.md) and [BIOS](development/UUP_WORKSPACE/R055/R055_OP60_KEYWIMBIOS_POST_20261226.md).
 
-**ONE NEXT** · Reconcile [PID7528](development/UUP_WORKSPACE/R055/R055_OP60_ISO_POST_20261226.md). Check Transport10248Pack.json and --verify-media, then boot QA. Do not replay. Fresh source-to-ISO RC6.3 qualification remains separate.
+[Transport ISO](development/UUP_WORKSPACE/R055/R055_OP60_ISOQA_POST_20261226.md) 5190748160 B SHA256 `C339C4FE8622B3650C9277230084E3F97C823D2AFDDF726B45D2ABA1FBB62F3A`. [UEFI](development/UUP_WORKSPACE/R055/R055_OP60_OPTTRANSPORTUEFI_POST_20261226.md) 11.038 s, [BIOS](development/UUP_WORKSPACE/R055/R055_OP60_OPTTRANSPORTBIOS_POST_20261226.md) 12.044 s sampled upper bounds to Setup only. These two ISO tests used the recovered B592 tree and RC6.3 packer.
+
+**ONE NEXT** · Reconcile [B603 RC6.3 public Build](development/UUP_WORKSPACE/R055/R055_OP60_RUN63_POST_20261226.md) started 13:48:00 UTC. PID 7088 via 4924 · 20261226T134800Z_249fd139 · S7a40545e. Check OP60 B603.claim, B603_Exit.json, B603_QA.json, console, engine, native mounts and output. No replay. RDC original 33/4 restored. D01–D16 retired only verified disposable B571 duplicates, OP14 preserved.
 
 **Installation requirement.** After language and keyboard select **Previous Version of Setup** on the setup option page. Stop if unavailable. On .10248 the modern installer requested the omitted winre.wim before OS apply and failed with [0x80070003](development/UUP_WORKSPACE/R055/R055_OP53_RC4_PANTHER_POST_20261215.md). Original media unchanged.
