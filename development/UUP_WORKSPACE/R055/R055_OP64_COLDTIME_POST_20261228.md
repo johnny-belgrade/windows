@@ -1,0 +1,7 @@
+# R055 OP64 COLDTIME POST
+
+2026-12-28T20:51:28.012Z
+
+PRE commit 00fc9524ff73cb91c49a32d26f402a2995d0d9bf blob e298afce869f6b2dc7a33ecd3982a198f82908db independently verified.
+
+TIMING wall/OS s winlogon 3.6804/1.3427 LogonUI 4.1236/1.7859 pending True Search Auto indexer 0. Next compare equal endpoints. Independent COLDTIMEQA 0510F380B7BD4B40A8230EAE6E6A839FDCB846327A6D0CB78919890AD5CFFB08.
