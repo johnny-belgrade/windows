@@ -1,0 +1,69 @@
+--- a/Engine/BlueLite/FinalWim.ps1
++++ b/Engine/BlueLite/FinalWim.ps1
+@@ -113,10 +113,18 @@
+     if ($code -ne 0 -and -not $AllowMissing) { throw "$Label failed with reg.exe exit code $code" }
+     return $code
+ }
+-function Get-RegRawValue([string]$Key,[string]$Name) {
++function Get-RegRawValue([string]$Key,[string]$Name,[switch]$DwordOnly) {
+     $Key=Convert-BL42HiveAlias $Key
+     $out=@(& reg.exe query $Key /v $Name 2>&1 | ForEach-Object { $_.ToString() })
+     if ($LASTEXITCODE -ne 0) { return $null }
++    if ($DwordOnly) {
++        $pattern='^\s*' + [regex]::Escape($Name) + '\s+REG_DWORD\s+(0x[0-9a-f]{1,8}|[0-9]{1,10})\s*$'
++        $values=@(foreach ($line in $out) {
++            if ($line -match $pattern) { $Matches[1] }
++        })
++        if ($values.Count -ne 1) { return $null }
++        return $values[0]
++    }
+     foreach ($line in $out) {
+         if ($line -match ('^\s*' + [regex]::Escape($Name) + '\s+REG_\S+\s+(.+?)\s*$')) { return $Matches[1] }
+     }
+@@ -254,6 +262,10 @@
+     $runScanHealth=Get-IniInt $profile 'RunScanHealth' 0
+     $keepDefender=Get-IniInt $profile 'KeepDefenderPayload' 1
+     $keepWU=Get-IniInt $profile 'KeepWindowsUpdateServicing' 1
++    if ($profile.ContainsKey('DisableSearchIndexing') -and
++        $profile['DisableSearchIndexing'] -cnotmatch '\A[01]\z') {
++        throw 'WSEARCH_PROFILE_INVALID'
++    }
+     $disableSearch=Get-IniInt $profile 'DisableSearchIndexing' 1
+     $disableSysMain=Get-IniInt $profile 'DisableSysMain' 1
+     $doSvcStart=Get-IniInt $profile 'DeliveryOptimizationStart' 3
+@@ -435,7 +447,34 @@
+         if ($null -eq $cur) { throw 'Could not read offline SYSTEM Select\Current.' }
+         $controlSet=('ControlSet{0:D3}' -f [int]$cur)
+         $disable=@('DiagTrack','dmwappushservice','WerSvc','RemoteRegistry','RemoteAccess','WMPNetworkSvc','MapsBroker')
+-        if ($disableSearch -ne 0) { $disable += 'WSearch' }
++        if ($disableSearch -eq 1) {
++            if ($actualBuild -cnotmatch '\A26300\.[1-9][0-9]*\z' -or
++                $baselineWimIdentity.Build -cne $actualBuild -or
++                $actualBuild -cne "$currentBuild.$ubr") { throw 'WSEARCH_BUILD_MISMATCH' }
++
++            $wsOwner="BL42_$($BL42Parent.RunId)_$($BL42Attempt)_SYSTEM"
++            if ($wsOwner -cnotmatch '\ABL42_[a-f0-9]{32}_[a-f0-9]{32}_SYSTEM\z' -or
++                $BL42SysName -cne $wsOwner) { throw 'WSEARCH_OWNER_MISMATCH' }
++            $wsSelect=Convert-BL42HiveAlias 'HKLM\BlueLiteSYSTEM\Select'
++            if ($wsSelect -cne "HKLM\$wsOwner\Select") { throw 'WSEARCH_SELECT_PATH' }
++            $wsCurrent=Convert-RegDword (Get-RegRawValue $wsSelect 'Current' -DwordOnly)
++            $wsDefault=Convert-RegDword (Get-RegRawValue $wsSelect 'Default' -DwordOnly)
++            if ($cur -lt 1 -or $cur -gt 999 -or $cur -ne $wsCurrent -or $cur -ne $wsDefault) {
++                throw 'WSEARCH_SELECT_MISMATCH'
++            }
++
++            $wsKey=Convert-BL42HiveAlias "HKLM\BlueLiteSYSTEM\$controlSet\Services\WSearch"
++            if ($wsKey -cne "HKLM\$wsOwner\$controlSet\Services\WSearch") { throw 'WSEARCH_KEY_MISMATCH' }
++            $wsBefore=Convert-RegDword (Get-RegRawValue $wsKey 'Start' -DwordOnly)
++            if ($null -eq $wsBefore -or $wsBefore -notin @(2,3,4)) { throw 'WSEARCH_START_INVALID' }
++            [void]$actions.Add("WSearch $controlSet Start before=$wsBefore")
++            if ($wsBefore -ne 4) {
++                Invoke-Reg @('add',$wsKey,'/v','Start','/t','REG_DWORD','/d','4','/f') 'Set offline WSearch Start' | Out-Null
++            }
++            $wsAfter=Convert-RegDword (Get-RegRawValue $wsKey 'Start' -DwordOnly)
++            if ($null -eq $wsAfter -or $wsAfter -ne 4) { throw 'WSEARCH_READBACK_FAILED' }
++            [void]$actions.Add("WSearch $controlSet Start readback=$wsAfter")
++        }
+         if ($disableSysMain -ne 0) { $disable += 'SysMain' }
+         foreach ($svc in $disable | Select-Object -Unique) {
+             $key="HKLM\BlueLiteSYSTEM\$controlSet\Services\$svc"
