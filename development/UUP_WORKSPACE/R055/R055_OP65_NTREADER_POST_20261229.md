@@ -1,0 +1,7 @@
+# R055 OP65 NTREADER POST
+
+2026-12-29T13:25:31.911Z
+
+PRE commit 89b38852966df75b36bfb46ce24314b1af337c96 blob 5199edea029e9bd86b76c7fa9eaeb7de5df4bd5e independently verified.
+
+HOLD compiler CS9191 on QueryInterface ref vs in. No disk accessed. NTREADERQA 56D9D0A6E527A81A74FA3BC05E1E0161514A08CEB0CED3B4045294620296B601. Next new revision.
