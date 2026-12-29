@@ -1,0 +1,34 @@
+--- a/Engine/BlueLite/FinalWim.ps1
++++ b/Engine/BlueLite/FinalWim.ps1
+@@ -435,7 +435,30 @@
+         if ($null -eq $cur) { throw 'Could not read offline SYSTEM Select\Current.' }
+         $controlSet=('ControlSet{0:D3}' -f [int]$cur)
+         $disable=@('DiagTrack','dmwappushservice','WerSvc','RemoteRegistry','RemoteAccess','WMPNetworkSvc','MapsBroker')
+-        if ($disableSearch -ne 0) { $disable += 'WSearch' }
++        # OP65 review draft. Only WSearch is in scope for this fixture.
++        if ($disableSearch -notin @(0,1)) { throw 'OP65_SEARCH_FLAG' }
++        if ($disableSearch -eq 1) {
++            if ($actualBuild -cne '26300.10253') { throw 'OP65_SEARCH_BUILD' }
++            $wsExpected="BL42_$($BL42Parent.RunId)_$($BL42Attempt)_SYSTEM"
++            if ($wsExpected -cnotmatch '^BL42_[a-f0-9]{32}_[a-f0-9]{32}_SYSTEM$' -or
++                $BL42SysName -cne $wsExpected) { throw 'OP65_SEARCH_OWNER' }
++            $wsDefault=Convert-RegDword (Get-RegRawValue 'HKLM\BlueLiteSYSTEM\Select' 'Default')
++            if ($null -eq $wsDefault -or $null -eq $cur -or $cur -lt 1 -or $cur -gt 999 -or
++                $cur -ne $wsDefault -or $controlSet -cne ('ControlSet{0:D3}' -f [int]$cur)) {
++                throw 'OP65_SEARCH_SELECT'
++            }
++            $wsKey=Convert-BL42HiveAlias "HKLM\BlueLiteSYSTEM\$controlSet\Services\WSearch"
++            if ($wsKey -cne "HKLM\$wsExpected\$controlSet\Services\WSearch") { throw 'OP65_SEARCH_PATH' }
++            $wsBefore=Convert-RegDword (Get-RegRawValue $wsKey 'Start')
++            if ($null -eq $wsBefore -or $wsBefore -notin @(2,3,4)) { throw 'OP65_SEARCH_PRE' }
++            [void]$actions.Add("WSearch $controlSet Start before=$wsBefore")
++            if ($wsBefore -ne 4) {
++                Invoke-Reg @('add',$wsKey,'/v','Start','/t','REG_DWORD','/d','4','/f') 'Set offline WSearch Start' | Out-Null
++            }
++            $wsObserved=Convert-RegDword (Get-RegRawValue $wsKey 'Start')
++            if ($null -eq $wsObserved -or $wsObserved -ne 4) { throw 'OP65_SEARCH_POST' }
++            [void]$actions.Add("WSearch $controlSet Start readback=$wsObserved")
++        }
+         if ($disableSysMain -ne 0) { $disable += 'SysMain' }
+         foreach ($svc in $disable | Select-Object -Unique) {
+             $key="HKLM\BlueLiteSYSTEM\$controlSet\Services\$svc"
