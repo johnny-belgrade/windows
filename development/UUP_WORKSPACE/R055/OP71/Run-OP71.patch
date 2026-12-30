@@ -1,0 +1,41 @@
+--- a/Run.ps1
++++ b/Run.ps1
+@@ -40,6 +40,38 @@
+   if ((Get-Item -LiteralPath $file).Attributes -band [IO.FileAttributes]::ReparsePoint) {throw "Reparse file $rel"}
+   if ((Get-FileHash -LiteralPath $file).Hash -ne $hash) {throw "Package digest mismatch $rel"}
+  }
++ # Only the Engine subtree is a closed set. The root also holds the original UUP files.
++ if ($Mode -notin 'PackMedia','CompactMedia','TransportMedia','VerifyMedia') {
++  $engineFiles=[Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
++  $engineDirs=[Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
++  foreach ($member in $seen) {
++   if (!$member.StartsWith('Engine/',[StringComparison]::Ordinal)) {continue}
++   [void]$engineFiles.Add($member)
++   $parentPath=$member
++   while ($parentPath.LastIndexOf('/') -gt 0) {
++    $parentPath=$parentPath.Substring(0,$parentPath.LastIndexOf('/'))
++    [void]$engineDirs.Add($parentPath)
++   }
++  }
++  if (!$engineFiles.Count) {throw 'No Engine files in the package manifest'}
++  $pendingDirs=[Collections.Generic.Stack[IO.DirectoryInfo]]::new()
++  $pendingDirs.Push([IO.DirectoryInfo]::new($engine))
++  while ($pendingDirs.Count) {
++   $folder=$pendingDirs.Pop()
++   PlainDirectory $folder.FullName
++   foreach ($item in $folder.EnumerateFileSystemInfos()) {
++    $relative=[IO.Path]::GetRelativePath($root,$item.FullName).Replace('\','/')
++    if ($item.Attributes -band [IO.FileAttributes]::ReparsePoint) {throw "Linked Engine member $relative"}
++    if ($item -is [IO.DirectoryInfo]) {
++     if (!$engineDirs.Contains($relative)) {throw "Unlisted Engine directory $relative"}
++     $pendingDirs.Push($item)
++    } elseif (!$engineFiles.Remove($relative)) {
++     throw "Unlisted Engine file $relative"
++    }
++   }
++  }
++  foreach ($missing in $engineFiles) {throw "Missing Engine file $missing"}
++ }
+  $pwsh=Join-Path $PSHOME 'pwsh.exe'
+  if (!$IsWindows -or $PSVersionTable.PSEdition -ne 'Core' -or ![Environment]::Is64BitProcess -or [Environment]::ProcessPath -ne $pwsh) {throw 'Use 64-bit pwsh.exe 7.5 or later on Windows.'}
+  $env:BLUELITE_OP29_PS7=$pwsh
