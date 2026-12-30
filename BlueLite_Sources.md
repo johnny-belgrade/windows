@@ -1,3 +1,11 @@
+## R055 OP70 · 2026-12-30
+
+[Current](BlueLite_Current_Status.md) is the only active checkpoint. [OP70 report](https://github.com/johnny-belgrade/windows/blob/8e70f07fe8276238cdff58bbde3579d61e8c306c/development/UUP_WORKSPACE/R055/R055_OP70_Layout_20261230.md) · [PS7 verifier](https://github.com/johnny-belgrade/windows/blob/636910aed49a3a1e025a7485e9b1f76c125e06b2/development/UUP_WORKSPACE/R055/OP70/Test-OP70.ps1) · [6 cases](https://github.com/johnny-belgrade/windows/blob/c90c5e08c0d58876ce76bb9cf5fd6be66cb7f0d9/development/UUP_WORKSPACE/R055/OP70/OP70-Cases.csv) · [Vendor inputs](development/UUP_WORKSPACE/R055/R055_OP70_VENDOR_POST_20261230.md) · [Archive](development/UUP_WORKSPACE/R055/R055_OP70_ARCHIVE_POST_20261230.md) · [Cleanup](development/UUP_WORKSPACE/R055/R055_OP70_CLOSE_POST_20261230.md).
+
+Three separate co-located 26300.10075, 10248 and 10253 trials. Each had 82 candidate files, 11 original UUPdump files and one retained source ZIP. Read-only Run and OP45 excerpts did not flag extra Engine files. The extra path never entered the selected 73-member list. Standalone Engine inventory rejected all three extras, including a hidden nested file, before OP45 in strict mode. No full package launch or actual staging. The check is still outside RC6.4.
+
+OP70 proof archive `C:\work\_UUP\UUP-history\R055_OP70\OP70-Layout-QA.zip` (68 entries), SHA256 `8FA2BA8E1959D5A99A46B21242F33B5B30687D73E44438E4C1B7E8F40A51D4B0`, with CSV. Journal `C:\work\logs\R055_20261121\OP70_20261230`.
+
 ## R055 OP69 · 2026-12-30
 
 [Current](BlueLite_Current_Status.md) remains the only active checkpoint. [OP69 report](https://github.com/johnny-belgrade/windows/blob/aca9bdd0ec270c16e2bf555631dad0c4ee847f6c/development/UUP_WORKSPACE/R055/R055_OP69_Manifest_20261230.md) · [PS7 verifier](https://github.com/johnny-belgrade/windows/blob/0919984835c0866f5a04e797541c05853b3ce141/development/UUP_WORKSPACE/R055/OP69/Test-OP69.ps1) · [8 cases](https://github.com/johnny-belgrade/windows/blob/51f68cf3d4746084f0a9c2fef73520661863d16c/development/UUP_WORKSPACE/R055/OP69/OP69-Cases.csv) · [Archive](development/UUP_WORKSPACE/R055/R055_OP69_ARCHIVE_POST_20261230.md) · [Cleanup](development/UUP_WORKSPACE/R055/R055_OP69_CLOSE_POST_20261230.md).
